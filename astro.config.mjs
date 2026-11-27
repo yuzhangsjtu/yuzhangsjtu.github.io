@@ -23,9 +23,9 @@ export default defineConfig({
   },
   i18n: {
     locales: ['zh', 'en'],
-    defaultLocale: 'zh',
+    defaultLocale: 'en',
     routing: {
-      // Mirrors next-intl `localePrefix: 'as-needed'` — zh has no prefix, /en/* is prefixed.
+      // Mirrors next-intl `localePrefix: 'as-needed'` — en has no prefix, /zh/* is prefixed.
       prefixDefaultLocale: false,
     },
   },

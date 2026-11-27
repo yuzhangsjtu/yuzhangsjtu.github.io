@@ -4,7 +4,7 @@ import PostDetailPage from '~/components/pages/PostDetailPage.astro'
 import { getPosts, slugOf } from '~/lib/content'
 
 export const getStaticPaths = (async () => {
-  const posts = await getPosts('zh')
+  const posts = await getPosts('en')
   return posts.map((post) => ({
     params: { category: post.data.category.slug, slug: slugOf(post.id) },
     props: { post },
@@ -14,4 +14,4 @@ export const getStaticPaths = (async () => {
 const { post } = Astro.props
 ---
 
-<PostDetailPage locale="zh" post={post} />
+<PostDetailPage locale="en" post={post} />

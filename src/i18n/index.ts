@@ -67,7 +67,7 @@ export const useTranslations = (locale: Locale, namespace: Namespace) => {
   }
 }
 
-/** zh (default) is unprefixed; en lives under /en — next-intl `as-needed`. */
+/** en (default) is unprefixed; zh lives under /zh — next-intl `as-needed`. */
 export const localizePath = (locale: Locale, path: string) => {
   const normalized = path.startsWith('/') ? path : `/${path}`
   return locale === defaultLocale ? normalized : `/${locale}${normalized}`

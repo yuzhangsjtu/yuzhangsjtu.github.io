@@ -5,7 +5,7 @@ import { getPosts, postPath } from '~/lib/content'
 import { localizedSite, siteConfig } from '~/site.config'
 
 export const GET: APIRoute = async (context) => {
-  const posts = await getPosts('zh')
+  const posts = await getPosts('en')
   return rss({
     title: localizedSite.zh.seo.title,
     description: localizedSite.zh.seo.description,
