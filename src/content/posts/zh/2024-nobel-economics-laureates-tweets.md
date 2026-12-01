@@ -1,7 +1,7 @@
 ---
 title: "2024年诺贝尔经济科学奖得主推文合集"
 date: 2024-10-14T20:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu", "起源问题"]
 summary: "制度是长期经济增长的根本原因。"
 ---

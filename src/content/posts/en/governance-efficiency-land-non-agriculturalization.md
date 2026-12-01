@@ -1,7 +1,7 @@
 ---
 title: "Governance Efficiency of Land Non-Agriculturalization (2): The Essence of Governance Efficiency"
 date: 2020-11-06T22:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Land Non-Agriculturalization", "Governance Efficiency", "New Institutional Economics", "Transaction Costs"]
 summary: "Returning to social science."
 ---

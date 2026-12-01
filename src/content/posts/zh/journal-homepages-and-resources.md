@@ -1,10 +1,10 @@
 ---
 title: "学科相关期刊主页及资源站"
 date: 2023-06-22T21:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["期刊"]
 summary: "整理了与我学科相关的重要期刊的主页，方便快速check文献进展，还补充了一些资源站。"
-pin: true
+pin: 1
 ---
 
 我宣布，APSR、AJPS已经不是政治学Top期刊了（Yau式发言）。追踪前沿政治科学研究，还是得看arxiv。——2025年3月14日。

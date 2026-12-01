@@ -1,10 +1,10 @@
 ---
 title: "Journal Homepages and Resource Sites in Related Disciplines"
 date: 2023-06-22T21:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Journals"]
 summary: "Compiled homepages of important journals in my discipline for quickly checking literature updates, along with some supplementary resource sites."
-pin: true
+pin: 1
 ---
 
 I hereby declare, APSR and AJPS are no longer top-tier political science journals (a Yau-style pronouncement). To keep up with frontier political science research, you have to check arXiv. — March 14, 2025.
@@ -63,7 +63,7 @@ I hereby declare, APSR and AJPS are no longer top-tier political science journal
 - [Quarterly Journal of Economics and Management](http://www.qjem.cn/CN/home)
 - [China Journal of Econometrics](https://cjoe.cjoe.ac.cn/CN/home)
 
-#### Flagship Journals and Sub-journals
+#### Multidisciplinary Journals and Their Sister Journals
 
 - [Nature](https://www.nature.com/nature/research-articles)
 - [Science](https://www.science.org/toc/science/current)

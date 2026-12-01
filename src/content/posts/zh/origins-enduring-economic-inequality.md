@@ -1,7 +1,7 @@
 ---
 title: "JEL-长期经济不平等的起源"
 date: 2025-03-03T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "技术、制度与文化的交互，产生了持久的不平等。"
 ---

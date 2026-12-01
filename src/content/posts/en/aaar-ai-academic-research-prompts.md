@@ -1,10 +1,9 @@
 ---
 title: "AAAR: Common Prompts for AI-Accelerated Academic Research"
 date: 2024-06-05T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["AAAR", "AI", "Prompt"]
 summary: "Commonly used prompts for accelerating academic research with AI."
-pin: true
 ---
 
 ### Commonly Used Prompts

@@ -1,7 +1,7 @@
 ---
 title: "RES-The Pastoral Origins of the Notion of Women's Chastity"
 date: 2024-11-13T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins"]
 summary: "Regions that historically relied on pastoralism imposed stricter restrictions on women's chastity and sexual behaviour."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "QJE-中国大一统与欧洲多中心的地理起源"
 date: 2024-11-18T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "地形很重要，有一个高连通性的平原至关重要。"
 ---

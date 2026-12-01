@@ -5,7 +5,7 @@
 // Motion entrance props become the yohaku-fade-up CSS animation.
 import type { Locale } from '~/i18n/config'
 import { useTranslations } from '~/i18n'
-import { countWords, getNotes, getPosts } from '~/lib/content'
+import { countWords, getPosts } from '~/lib/content'
 import { localizedSite, siteConfig } from '~/site.config'
 import HomeIntro from './HomeIntro.astro'
 import SocialIcon from './SocialIcon.astro'
@@ -23,11 +23,8 @@ const { avatar, socialIds } = siteConfig.user
 
 // HeroWritingStats — articleCount / word count / days since first publish
 const posts = await getPosts(locale)
-const notes = await getNotes(locale)
-const articleCount = posts.length + notes.length
-const totalWordCount =
-  posts.reduce((n, p) => n + countWords(p.body ?? ''), 0) +
-  notes.reduce((n, p) => n + countWords(p.body ?? ''), 0)
+const articleCount = posts.length
+const totalWordCount = posts.reduce((n, p) => n + countWords(p.body ?? ''), 0)
 const wordCountDisplay = totalWordCount
   ? locale === 'en'
     ? Math.round(totalWordCount / 1000)

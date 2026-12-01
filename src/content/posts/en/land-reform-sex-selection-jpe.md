@@ -1,7 +1,7 @@
 ---
 title: "JPE — The Household Responsibility System Caused About One Million Girls to \"Disappear\""
 date: 2024-03-12T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Gender and Marriage"]
 summary: "The Household Responsibility System induced the \"disappearance\" of about one million girls, with effects concentrated in multi-child families whose firstborn was a girl."
 ---

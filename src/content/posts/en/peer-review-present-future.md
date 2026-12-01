@@ -1,7 +1,7 @@
 ---
 title: "PNAS - The Present and Future of Peer Review"
 date: 2025-03-10T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "May you encounter normal reviewers."
 ---

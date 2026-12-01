@@ -1,7 +1,7 @@
 ---
 title: 超级人工智能与“最后的人”
 date: 2026-01-29T23:00:00+08:00
-category: { name: 研究笔记, slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: [HIBL, AAAR]
 summary: “我们发明了幸福”，末人说，并且眨眨眼。
 ---

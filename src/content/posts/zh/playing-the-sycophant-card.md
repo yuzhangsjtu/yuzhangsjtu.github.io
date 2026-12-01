@@ -1,7 +1,7 @@
 ---
 title: "AJPS-向独裁者表忠心的逻辑与后果"
 date: 2024-09-11T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "弱势的官员更容易阿谀奉承独裁者。"
 ---

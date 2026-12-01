@@ -1,7 +1,7 @@
 ---
 title: "从因果推断迈向Top5-因果推断资料简介"
 date: 2023-05-26T21:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["因果推断"]
 summary: "想以网络的形式促进学习，与大家共同进步！"
 ---

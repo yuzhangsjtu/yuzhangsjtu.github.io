@@ -1,7 +1,7 @@
 ---
 title: "EJ-日食与批判性思维及复杂性的起源"
 date: 2024-01-22T14:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "日食，对于激发好奇心、促进认知能力发展和人力资本积累具有重要作用，并进而对技术发展和经济增长产生影响。"
 ---

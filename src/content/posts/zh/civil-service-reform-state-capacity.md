@@ -1,7 +1,7 @@
 ---
 title: "AER-减少政治对行政的干预可以提升国家能力"
 date: 2024-08-02T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "基于竞争选拔的公务员聘用制度，减少了政治对行政的干预，提升了公共部门绩效。"
 ---

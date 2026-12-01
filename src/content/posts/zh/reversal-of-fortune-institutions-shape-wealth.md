@@ -1,7 +1,7 @@
 ---
 title: "QJE-制度塑造了近500年全球财富格局，而不是地理"
 date: 2024-06-04T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "欧洲殖民者在原本落后的地区采取了保护私有产权和鼓励投资的制度，使得这些地区在今后的发展中超越原本更富有的地区，实现“财富逆转”。"
 ---

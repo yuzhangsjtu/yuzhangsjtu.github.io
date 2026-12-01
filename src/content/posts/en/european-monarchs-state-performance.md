@@ -1,7 +1,7 @@
 ---
 title: "ECTA — The Effect of European Monarchs on State Performance"
 date: 2025-02-24T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Using the coefficient of inbreeding as an instrumental variable, the study confirms that the effect of monarchs' ability on state performance is causal."
 ---

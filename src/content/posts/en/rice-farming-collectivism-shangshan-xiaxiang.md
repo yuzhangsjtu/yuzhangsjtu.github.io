@@ -1,7 +1,7 @@
 ---
 title: "NC — A quasi-random experiment from the \"Down to the Countryside\" movement shows that farming rice makes people more collectivistic"
 date: 2024-03-07T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "Using a social experiment in which people were randomly assigned to two comparable rice and wheat farms during the \"Down to the Countryside\" movement, the study finds that people who farm rice are more collectivistic than people who farm wheat, and that this cultural difference can form within a single generation."
 ---

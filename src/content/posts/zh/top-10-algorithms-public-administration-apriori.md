@@ -1,7 +1,7 @@
 ---
 title: "十大经典算法及其在公共管理学科的应用：Apriori"
 date: 2022-02-20T23:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["Apriori"]
 summary: "十大经典算法，及其在公共管理学科的应用。"
 ---

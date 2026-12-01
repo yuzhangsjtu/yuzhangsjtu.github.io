@@ -1,7 +1,7 @@
 ---
 title: "NBER WP-排华法案对美国西部经济发展的影响"
 date: 2024-10-14T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "排华法案减缓了美国西部各州的经济增长。"
 ---

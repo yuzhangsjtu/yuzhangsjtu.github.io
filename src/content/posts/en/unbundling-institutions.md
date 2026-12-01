@@ -1,7 +1,7 @@
 ---
 title: "JPE - Unbundling Institutions: Property Rights Institutions and Contracting Institutions"
 date: 2024-07-03T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu", "Origins Question"]
 summary: "Opening the black box of institutions to investigate how property rights institutions and contracting institutions affect the economy."
 ---

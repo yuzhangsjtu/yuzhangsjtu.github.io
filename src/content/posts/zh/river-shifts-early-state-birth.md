@@ -1,7 +1,7 @@
 ---
 title: "AER-国家从何而来？河流改道与早期国家的诞生"
 date: 2025-04-25T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "河流改道通过提高跨聚落协作回报触发了苏美尔早期城邦的诞生。"
 ---

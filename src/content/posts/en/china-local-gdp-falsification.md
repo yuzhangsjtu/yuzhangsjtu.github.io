@@ -1,7 +1,7 @@
 ---
 title: "JPubE - Chinese Local Governments' GDP Falsification to Meet Targets"
 date: 2025-03-07T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Chinese local governments manipulate data so that GDP growth meets targets."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "学术界的奖励投机(Reward Hacking)"
 date: 2025-11-06T20:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["AI"]
 summary: "我想说的是关于勇气与相信自己的故事。"
 ---

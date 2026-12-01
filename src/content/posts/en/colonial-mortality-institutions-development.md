@@ -1,7 +1,7 @@
 ---
 title: "AER - Differences in Settler Mortality Shaped Institutional Differences Across Colonies and Influenced Today's Economic Development"
 date: 2024-06-11T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu", "Origins Question"]
 summary: "Using settler mortality as an innovative instrumental variable, the authors find that the early colonial institutions determined by settler mortality have a profound impact on modern economic performance, revealing the key role of institutions in long-term economic development."
 ---

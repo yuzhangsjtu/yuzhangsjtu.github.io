@@ -1,7 +1,7 @@
 ---
 title: "RES-经济一体化与民主的传播"
 date: 2024-08-20T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "民主国家之间的贸易促进了民主的传播，但与非民主国家的贸易对民主的影响微乎其微。"
 ---

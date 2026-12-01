@@ -1,7 +1,7 @@
 ---
 title: "Handbook of Event Study"
 date: 2023-11-11T10:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Event Study", "Causal Inference", "DID"]
 summary: "The basic principles, code experiments, and considerations of the event study method."
 ---

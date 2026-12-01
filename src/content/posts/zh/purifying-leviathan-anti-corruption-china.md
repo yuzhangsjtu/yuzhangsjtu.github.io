@@ -1,7 +1,7 @@
 ---
 title: "JoP-净化利维坦：从绩效到忠诚的中国反腐运动"
 date: 2024-12-17T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "概念化并实证检验了中国过去30年存在的从容忍腐败到惩处腐败的治理转变。"
 ---

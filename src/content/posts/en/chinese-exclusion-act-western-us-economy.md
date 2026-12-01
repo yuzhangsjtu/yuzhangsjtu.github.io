@@ -1,7 +1,7 @@
 ---
 title: "(NBER WP) The Impact of the Chinese Exclusion Act on Western U.S. Economic Development"
 date: 2024-10-14T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "The Chinese Exclusion Act slowed economic growth in the western U.S. states."
 ---

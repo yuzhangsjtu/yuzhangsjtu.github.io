@@ -1,0 +1,96 @@
+---
+// /research — publications only (papers tied to a project, e.g. Vibe
+// Research, are shown on that project's page instead). Data lives in src/data/publications.ts;
+// while it's empty the page shows a pointer to Google Scholar.
+import type { Locale } from '~/i18n/config'
+import { useTranslations } from '~/i18n'
+import type { PublicationStatus } from '~/data/publications'
+import { publications } from '~/data/publications'
+import { siteConfig } from '~/site.config'
+import BaseLayout from '~/layouts/BaseLayout.astro'
+import NormalContainer from '~/components/layout/NormalContainer.astro'
+import PublicationItem from '~/components/modules/research/PublicationItem.astro'
+
+interface Props {
+  locale: Locale
+}
+
+const { locale } = Astro.props
+const t = useTranslations(locale, 'research')
+const tCommon = useTranslations(locale, 'common')
+
+const statusOrder: PublicationStatus[] = [
+  'published',
+  'working',
+  'preprint',
+  'in_progress',
+]
+const groups = statusOrder
+  .map((status) => ({
+    status,
+    items: publications
+      .filter((p) => !p.project && p.status === status)
+      .sort((a, b) => b.year - a.year),
+  }))
+  .filter((g) => g.items.length > 0)
+
+const { scholarUrl } = siteConfig
+---
+
+<BaseLayout locale={locale} title={tCommon('page_title_research')}>
+  <NormalContainer>
+    <div class="text-label-12 uppercase tracking-[4px] text-neutral-5">
+      Research
+    </div>
+    <h1 class="mt-2.5 text-title-28 font-normal text-neutral-9">
+      {t('heading')}
+    </h1>
+
+    {
+      groups.length === 0 ? (
+        <p class="mt-10 border-t border-black/[0.06] pt-8 text-copy-14 leading-relaxed text-neutral-7 dark:border-white/[0.06]">
+          {t('empty')}{' '}
+          {scholarUrl && (
+            <a
+              class="text-accent hover:underline"
+              href={scholarUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Google Scholar ↗
+            </a>
+          )}
+        </p>
+      ) : (
+        groups.map((group) => (
+          <section class="mt-10">
+            <h2 class="border-b border-black/[0.06] pb-2 text-label-12 uppercase tracking-[2px] text-neutral-6 dark:border-white/[0.06]">
+              {t(`status_${group.status}`)}
+            </h2>
+            <ol class="mt-2">
+              {group.items.map((pub) => (
+                <PublicationItem locale={locale} pub={pub} />
+              ))}
+            </ol>
+          </section>
+        ))
+      )
+    }
+
+    {
+      groups.length > 0 && scholarUrl && (
+        <p class="mt-10 text-label-12 text-neutral-6">
+          {t('full_list')}{' '}
+          <a
+            class="hover:text-accent"
+            href={scholarUrl}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Google Scholar ↗
+          </a>
+        </p>
+      )
+    }
+  </NormalContainer>
+</BaseLayout>

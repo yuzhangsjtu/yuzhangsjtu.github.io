@@ -1,7 +1,7 @@
 ---
 title: "JPubE-中国地方政府的GDP达标造假"
 date: 2025-03-07T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "中国地方政府存在操纵数据以使得GDP增长达标的行为。"
 ---

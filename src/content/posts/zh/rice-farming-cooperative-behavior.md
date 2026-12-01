@@ -1,7 +1,7 @@
 ---
 title: "EJ-水稻种植与合作行为的起源"
 date: 2024-02-14T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "实验显示，水稻与小麦种植的耕作差异影响了中国南北方民众的合作行为。"
 ---

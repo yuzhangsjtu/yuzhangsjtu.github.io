@@ -1,7 +1,7 @@
 ---
 title: "Reward Hacking in Academia"
 date: 2025-11-06T20:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["AI"]
 summary: "I want to tell a story about courage and believing in yourself."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "AER-长期导向思维（短视）的农业起源"
 date: 2024-03-05T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "农业投资自然回报的地理差异对不同社会的时间偏好产生了持续影响。"
 ---

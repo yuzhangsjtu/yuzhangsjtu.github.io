@@ -1,7 +1,7 @@
 ---
 title: "并不永久的“永久基本农田”"
 date: 2020-04-16T21:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["讲座", "笔记", "耕地"]
 summary: "探讨耕地保护政策转型，聚焦特殊时期粮食安全与永久基本农田的动态调整。"
 ---

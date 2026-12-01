@@ -1,7 +1,7 @@
 ---
 title: "PNAS-姓名会影响长相吗？姓名作为社会标签的自我实现"
 date: 2024-07-22T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "一个人的面部特征会随着时间的发展，逐渐与其名字的社会刻板印象相符。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Science - Dialogues with AI Can Durably Reduce Conspiracy Beliefs"
 date: 2024-09-16T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Well-designed AI systems can play an important role in improving public discourse and countering misinformation."
 ---

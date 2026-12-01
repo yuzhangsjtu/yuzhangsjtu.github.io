@@ -1,7 +1,7 @@
 ---
 title: "JPubE - When the Government Runs Short of Money, It Collects More Tax"
 date: 2024-07-09T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Austerity"]
 summary: "Exploiting the quasi-natural experiment of the abolition of the agricultural tax, this study finds that county governments largely offset the revenue loss from the agricultural tax's abolition by strengthening tax enforcement (particularly of the VAT)."
 ---

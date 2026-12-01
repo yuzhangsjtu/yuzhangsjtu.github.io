@@ -1,7 +1,7 @@
 ---
 title: "Input-Output Analysis Study Notes (1): BNU Lecture"
 date: 2020-07-23T20:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Input-Output Analysis", "MRIO", "Input-Output"]
 summary: "Starting to learn a new skill. I want to work with Kui on the synergies and trade-offs of SDGs, and on the carbon emission problems of China's agricultural transition."
 ---

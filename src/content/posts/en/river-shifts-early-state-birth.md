@@ -1,7 +1,7 @@
 ---
 title: "AER - Where Do States Come From? River Shifts and the Birth of Early States"
 date: 2025-04-25T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "River shifts triggered the birth of early Sumerian city-states by raising the returns to inter-settlement cooperation."
 ---

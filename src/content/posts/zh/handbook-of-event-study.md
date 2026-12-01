@@ -1,7 +1,7 @@
 ---
 title: "Handbook of Event Study"
 date: 2023-11-11T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["事件研究", "因果推断", "DID"]
 summary: "事件研究法的基本原理、代码实验与注意事项。"
 ---

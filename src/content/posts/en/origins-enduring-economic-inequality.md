@@ -1,7 +1,7 @@
 ---
 title: "JEL - The Origins of Enduring Economic Inequality"
 date: 2025-03-03T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Problem"]
 summary: "The interaction of technology, institutions, and culture produced enduring inequality."
 ---

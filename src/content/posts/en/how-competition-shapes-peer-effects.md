@@ -1,7 +1,7 @@
 ---
 title: "REStat — The Negative Effect of Competitive Roommates? How Competition Shapes Peer Effects"
 date: 2024-06-26T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Using the case of a university that randomly assigns roommates, the study finds that competition produces negative effects when two high-achieving students become roommates."
 ---

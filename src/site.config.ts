@@ -37,6 +37,8 @@ export const siteConfig = {
       icp: null as { text: string; link: string } | null,
     },
   },
+  // Full publication list; the /research page links here while it's empty.
+  scholarUrl: 'https://scholar.google.com/citations?user=nyGUv2kAAAAJ&hl=en',
   // 本站第一篇「关于」落款 2020.3.28 — used by the hero "days" counter.
   firstPublishDate: '2020-03-28',
 } as const

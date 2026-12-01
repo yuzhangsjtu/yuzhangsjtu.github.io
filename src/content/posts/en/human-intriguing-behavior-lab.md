@@ -4,7 +4,7 @@ date: 2024-01-18T17:00:00+08:00
 category: { name: "Essay", slug: essay }
 tags: ["HIBL"]
 summary: "The reasons behind creating HIBL and its orientation."
-pin: true
+pin: 2
 ---
 
 "Human Intriguing Behavior Laboratory" (**HIBL**) — I spent a long time mulling over this name.

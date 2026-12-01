@@ -1,7 +1,7 @@
 ---
 title: "NBER WP - Why Is Fertility So Low in High Income Countries?"
 date: 2025-07-08T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "The prime years for childbearing are also the prime years for doing many other things."
 ---

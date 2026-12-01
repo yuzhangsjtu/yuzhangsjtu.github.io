@@ -1,7 +1,7 @@
 ---
 title: "JUE-利用夜间灯光识别官员晋升中的GDP造假"
 date: 2024-07-18T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "利用官员晋升中的年龄断点，发现市长的晋升激励使GDP增长率出现约3个百分点的造假，这一效应在夜间灯光等其他不可操纵的经济增长指标中观察不到。"
 ---

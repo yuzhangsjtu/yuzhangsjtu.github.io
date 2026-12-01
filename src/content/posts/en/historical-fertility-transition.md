@@ -1,7 +1,7 @@
 ---
 title: "CIT5 — Historical Fertility Transition: A Joint Reading of RES and EJ Papers"
 date: 2023-09-23T22:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Fertility Rate", "Causal Inference", "DID"]
 summary: "Two papers that echo each other tell the story of how the modern European low-fertility transition spread, showing that beyond economics, cultural factors also matter significantly for modernity."
 ---

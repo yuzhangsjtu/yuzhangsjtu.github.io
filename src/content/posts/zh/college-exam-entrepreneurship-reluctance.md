@@ -1,7 +1,7 @@
 ---
 title: "EJ-高考考得好，创业动力小"
 date: 2024-10-31T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "高考分数高的群体，更愿意选择进入体制，而不是创业。"
 ---

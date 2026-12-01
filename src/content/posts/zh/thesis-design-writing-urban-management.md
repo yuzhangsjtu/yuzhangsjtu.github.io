@@ -1,7 +1,7 @@
 ---
 title: "城市管理研究毕业论文的设计和写作：导师的角度"
 date: 2020-10-09T21:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["毕业论文"]
 summary: "荣荣的毕业论文已经快写完了，而我的还没开始..."
 ---

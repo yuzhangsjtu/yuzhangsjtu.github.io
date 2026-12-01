@@ -1,7 +1,7 @@
 ---
 title: "Ecologically unequal exchanges driven by EU consumption"
 date: 2023-11-17T10:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["MRIO", "MATLAB", "Input-Output Analysis"]
 summary: "An analysis of a Nature Sustainability paper on the ecological inequality driven by EU consumption; one of the applications of MRIO."
 ---

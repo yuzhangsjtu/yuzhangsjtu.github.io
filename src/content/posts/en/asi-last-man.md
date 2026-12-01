@@ -1,7 +1,7 @@
 ---
 title: Superintelligence and the "Last Man"
 date: 2026-01-29T23:00:00+08:00
-category: { name: Research Notes, slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: [HIBL, AAAR]
 summary: '"We have invented happiness," say the Last Men, and they blink.'
 ---

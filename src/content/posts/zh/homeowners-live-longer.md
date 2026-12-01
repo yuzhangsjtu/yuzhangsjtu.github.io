@@ -1,7 +1,7 @@
 ---
 title: "Demography-有房的人活得更久"
 date: 2025-01-06T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "答案是显而易见的，谁不想有大house呢？"
 ---

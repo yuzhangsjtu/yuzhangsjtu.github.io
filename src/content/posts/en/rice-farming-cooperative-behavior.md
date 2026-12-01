@@ -1,7 +1,7 @@
 ---
 title: "EJ — Rice Farming and the Origins of Cooperative Behaviour"
 date: 2024-02-14T10:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "Experiments show that differences in farming practices between rice and wheat cultivation have influenced cooperative behavior among people in southern and northern China."
 ---

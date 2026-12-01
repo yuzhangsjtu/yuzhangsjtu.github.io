@@ -5,7 +5,7 @@
 // native title attributes; motion entrances become CSS animations.
 import type { Locale } from '~/i18n/config'
 import { localizePath, useTranslations } from '~/i18n'
-import { getNotes, getPosts, notePath, postPath } from '~/lib/content'
+import { getPosts, postPath } from '~/lib/content'
 import {
   buildTimelineModel,
   clusterRailItems,
@@ -23,9 +23,6 @@ const yearAgo = Date.now() - 365 * 86400000
 const posts = (await getPosts(locale)).filter(
   (p) => p.data.date.getTime() >= yearAgo,
 )
-const notes = (await getNotes(locale)).filter(
-  (n) => n.data.date.getTime() >= yearAgo,
-)
 
 const model = buildTimelineModel([
   ...posts.map((p) => ({
@@ -33,12 +30,6 @@ const model = buildTimelineModel([
     title: p.data.title,
     href: localizePath(locale, postPath(p)),
     createdAt: p.data.date,
-  })),
-  ...notes.map((n) => ({
-    id: n.id,
-    title: n.data.title,
-    href: localizePath(locale, notePath(n)),
-    createdAt: n.data.date,
   })),
 ])
 
@@ -134,7 +125,7 @@ const dots = model ? clusterRailItems(model.items) : []
         <div class="flex flex-col gap-10">
           {model.seasons.map((season) => (
             <div>
-              <a class="block" href={localizePath(locale, '/timeline')}>
+              <a class="block" href={localizePath(locale, '/posts')}>
                 <div class="flex items-baseline justify-between">
                   <span
                     class:list={[
@@ -195,7 +186,7 @@ const dots = model ? clusterRailItems(model.items) : []
         {' · '}
         <a
           class="text-accent transition-opacity not-italic hover:opacity-70"
-          href={localizePath(locale, '/timeline')}
+          href={localizePath(locale, '/posts')}
         >
           {t('timeline_view_all')}
           <i class="i-mingcute-arrow-right-line ml-0.5 text-label-12" />

@@ -4,7 +4,7 @@ date: 2024-01-18T17:00:00+08:00
 category: { name: "随笔", slug: essay }
 tags: ["HIBL"]
 summary: "HIBL的创建缘由与面向。"
-pin: true
+pin: 2
 ---
 
 “人类有趣行为实验室”(Human Intriguing Behavior Laboratory，**HIBL**)，这个名称想了很久。

@@ -1,7 +1,7 @@
 ---
 title: "AER-利用房地产市场对香港政权更迭风险进行定价"
 date: 2024-04-09T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "利用香港独特的土地租赁制度作为一个天然实验，来检验预期的政治制度变迁对房地产市场的影响。"
 ---

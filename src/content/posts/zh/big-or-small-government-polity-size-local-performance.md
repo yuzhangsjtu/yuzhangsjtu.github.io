@@ -1,7 +1,7 @@
 ---
 title: "AER-大政府or小政府？政体规模与地方政府绩效"
 date: 2024-08-26T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "小规模的地方政府更能提供高效和公平的公共服务。"
 ---

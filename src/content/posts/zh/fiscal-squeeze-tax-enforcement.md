@@ -1,7 +1,7 @@
 ---
 title: "JPubE-政府缺钱时会多收税"
 date: 2024-07-09T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Austerity"]
 summary: "利用取消农业税的准自然实验，发现县级政府通过加强税收执行（特别是增值税）来大部分抵消了农业税废除带来的收入损失。"
 ---

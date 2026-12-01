@@ -1,7 +1,7 @@
 ---
 title: "PNAS-同行评议的现状与未来"
 date: 2025-03-10T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "祝你遇到正常的审稿人。"
 ---

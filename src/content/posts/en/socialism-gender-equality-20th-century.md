@@ -1,7 +1,7 @@
 ---
 title: "JCE-Socialism Promoted Gender Equality in the 20th Century"
 date: 2025-06-30T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "In socialist countries, girls' heights caught up."
 ---

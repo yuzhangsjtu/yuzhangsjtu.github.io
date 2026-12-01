@@ -1,15 +1,10 @@
 ---
 // Ported from (home)/components/RecentWriting.tsx — numbered vertical list
-// merging recent posts + notes (top 5), featured first item.
+// of the 5 most recent posts, featured first item.
 import type { Locale } from '~/i18n/config'
 import { useTranslations } from '~/i18n'
 import { localizePath } from '~/i18n'
-import {
-  getNotes,
-  getPosts,
-  notePath,
-  postPath,
-} from '~/lib/content'
+import { getPosts, postPath } from '~/lib/content'
 import SectionHeading from './SectionHeading.astro'
 
 interface Props {
@@ -19,39 +14,13 @@ interface Props {
 const { locale } = Astro.props
 const t = useTranslations(locale, 'home')
 
-const posts = await getPosts(locale)
-const notes = await getNotes(locale)
-
-interface MergedItem {
-  type: 'post' | 'note'
-  title: string
-  href: string
-  createdAt: Date
-  weather?: string
-  summary?: string
-  categoryName?: string
-}
-
-const merged: MergedItem[] = [
-  ...posts.map((p) => ({
-    type: 'post' as const,
-    title: p.data.title,
-    href: localizePath(locale, postPath(p)),
-    createdAt: p.data.date,
-    summary: p.data.summary,
-    categoryName: p.data.category.name,
-  })),
-  ...notes.map((n) => ({
-    type: 'note' as const,
-    title: n.data.title,
-    href: localizePath(locale, notePath(n)),
-    createdAt: n.data.date,
-    weather: n.data.weather,
-    summary: n.data.summary,
-  })),
-]
-  .sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime())
-  .slice(0, 5)
+const merged = (await getPosts(locale)).slice(0, 5).map((p) => ({
+  title: p.data.title,
+  href: localizePath(locale, postPath(p)),
+  createdAt: p.data.date,
+  summary: p.data.summary,
+  categoryName: p.data.category.name,
+}))
 ---
 
 {
@@ -72,8 +41,7 @@ const merged: MergedItem[] = [
         />
         {merged.map((item, index) => {
           const isFeatured = index === 0
-          const typeLabel =
-            item.type === 'post' ? t('second_post') : t('second_note')
+          const typeLabel = t('second_post')
           return (
             <div class="relative py-4 pl-10">
               <span
@@ -94,7 +62,6 @@ const merged: MergedItem[] = [
                       data-relative-time
                       datetime={item.createdAt.toISOString()}
                     />
-                    {item.weather && <> · {item.weather}</>}
                   </div>
                   <div class="mt-2 text-title-20 font-medium leading-normal text-neutral-9 transition-colors hover:text-accent">
                     {item.title}
@@ -119,9 +86,7 @@ const merged: MergedItem[] = [
                     </span>
                   </div>
                   <div class="mt-1 text-label-12 text-neutral-6">
-                    {item.type === 'note'
-                      ? typeLabel
-                      : `${typeLabel}${item.categoryName ? ` · ${item.categoryName}` : ''}`}
+                    {`${typeLabel}${item.categoryName ? ` · ${item.categoryName}` : ''}`}
                   </div>
                 </a>
               )}

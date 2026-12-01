@@ -1,7 +1,7 @@
 ---
 title: "警惕因果推断中的可能陷阱"
 date: 2020-04-23T23:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["笔记", "因果推断", "准实验方法", "房产税"]
 summary: "准实验方法有严格的假设条件和检验程序，为规避可能的陷阱，需要进行严谨的研究设计"
 ---

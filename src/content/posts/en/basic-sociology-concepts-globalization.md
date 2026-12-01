@@ -1,7 +1,7 @@
 ---
 title: "Basic Sociology Concepts: Globalization"
 date: 2021-09-25T11:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Globalization", "Nation-State"]
 summary: "The various processes that bring geographically dispersed populations closer together, increase their interactions, and turn the entire planet into a community of fate or a global society."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "JCE-社会主义促进了20世纪的性别平等"
 date: 2025-06-30T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "社会主义国家女孩身高跟上啦。"
 ---

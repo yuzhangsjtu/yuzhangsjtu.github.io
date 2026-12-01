@@ -1,7 +1,7 @@
 ---
 title: "Demography — Homeowners Live Longer"
 date: 2025-01-06T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "The answer is obvious: who doesn't want a big house?"
 ---

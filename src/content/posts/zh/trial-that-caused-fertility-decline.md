@@ -1,7 +1,7 @@
 ---
 title: "RES-一个案件引发的生育率下降"
 date: 2024-04-25T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "性别与生育"]
 summary: "Bradlaugh–Besant审判促使生育率下降沿英国文化圈排他性传播。"
 ---

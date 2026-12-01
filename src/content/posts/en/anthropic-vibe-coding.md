@@ -1,7 +1,7 @@
 ---
 title: Anthropic — AI-Assisted Coding Hurts Skill Formation
 date: 2026-02-01T22:00:00+08:00
-category: { name: Research Notes, slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: [HIBL]
 summary: Vibe coding feels great now — and is dangerous in the long run.
 ---

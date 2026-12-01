@@ -1,7 +1,7 @@
 ---
 title: "Not Permanent \"Permanent Basic Farmland\""
 date: 2020-04-16T21:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Lecture", "Notes", "Farmland"]
 summary: "An exploration of the transformation of farmland protection policy, focusing on food security in special periods and the dynamic adjustment of permanent basic farmland."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "RES-女性贞洁观念的畜牧业起源"
 date: 2024-11-13T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "历史上依赖畜牧业的地区，对女性贞洁和性行为的限制更为严格。"
 ---

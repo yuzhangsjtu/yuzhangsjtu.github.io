@@ -1,7 +1,7 @@
 ---
 title: "China's Economic Development and Carbon Emissions"
 date: 2020-11-22T17:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["MRIO", "Carbon Emissions"]
 summary: "Professor Mi's series of studies is truly excellent: focused research questions, with both scale and precision."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "《自然》及子刊集的交叉研究概览与优质期刊写作发文技巧"
 date: 2020-09-15T17:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["Nature"]
 summary: "我一定会发nature。"
 ---

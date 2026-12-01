@@ -1,7 +1,7 @@
 ---
 title: "JDE-那些考公失败的人，后来怎么样了"
 date: 2024-06-19T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "DID"]
 summary: "备考公务员最终可能是无效的投资：那些没有上岸的人，在后来收入潜力更低、成家更晚、并且失业的可能性更大。"
 ---

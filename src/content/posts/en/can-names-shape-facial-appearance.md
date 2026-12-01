@@ -1,7 +1,7 @@
 ---
 title: "PNAS - Can Names Shape Facial Appearance? The Self-Fulfillment of Names as Social Labels"
 date: 2024-07-22T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origin Problem"]
 summary: "Over time, a person's facial features gradually come to match the social stereotypes associated with their name."
 ---

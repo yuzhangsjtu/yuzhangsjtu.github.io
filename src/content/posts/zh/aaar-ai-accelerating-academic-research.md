@@ -1,7 +1,7 @@
 ---
 title: "AAAR-使用AI加速学术研究的方法论与经验"
 date: 2025-02-20T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "AI", "AAAR"]
 summary: "一个社会科学博士生的AI使用经验。"
 ---

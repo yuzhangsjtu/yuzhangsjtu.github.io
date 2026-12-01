@@ -1,7 +1,7 @@
 ---
 title: "RES-庭审直播缩小了司法审判中的性别差距"
 date: 2025-08-04T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "有效公开更有公道。"
 ---

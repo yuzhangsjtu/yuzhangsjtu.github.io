@@ -36,7 +36,7 @@ const DRY = args.includes('--dry')
 
 const CATEGORIES = {
   essay: { zh: '随笔', en: 'Essay' },
-  research: { zh: '研究笔记', en: 'Research Notes' },
+  reading: { zh: '读书笔记', en: 'Reading Notes' },
   tech: { zh: '技术', en: 'Tech' },
 }
 
@@ -136,7 +136,7 @@ async function getMetadata(post) {
 - "title_en": natural English translation of the title (keep leading source labels like "Science-" or "EJ-" as "Science — " style prefixes; keep numbering like (一) as "(1)")
 - "summary_en": English translation of the Chinese summary (or of your generated one), one sentence, keep the author's tone
 - "tags_en": array translating each tag to short English tags (keep acronyms as-is)
-- "category": exactly one of "essay" (life, feelings, diary-like prose, poems), "research" (academic notes, papers, methods, data, policy analysis), "tech" (site building, tooling, software how-tos)
+- "category": exactly one of "essay" (life, feelings, diary-like prose, poems), "reading" (academic notes, papers, methods, data, policy analysis), "tech" (site building, tooling, software how-tos)
 ${post.excerpt ? '' : '- "summary_zh": a one-sentence Chinese summary of the post in the author’s tone (≤30 chars)\n'}`
   const user = `Title: ${post.title}
 Tags: ${post.tags.join(', ') || '(none)'}

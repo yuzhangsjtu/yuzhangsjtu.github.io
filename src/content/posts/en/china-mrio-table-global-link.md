@@ -1,7 +1,7 @@
 ---
 title: "The Compilation of China's Multi-Regional Input-Output Tables and Their Linking with Global Tables"
 date: 2020-10-30T20:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["MRIO", "Input-Output Analysis"]
 summary: "I couldn't really follow it, but IELab is worth keeping an eye on."
 ---

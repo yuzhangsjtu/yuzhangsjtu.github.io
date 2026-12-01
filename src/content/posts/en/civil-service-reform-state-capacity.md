@@ -1,7 +1,7 @@
 ---
 title: "AER: Reducing Political Interference in Administration Can Enhance State Capacity"
 date: 2024-08-02T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "A civil service hiring system based on competitive selection reduced political interference in administration and improved public sector performance."
 ---

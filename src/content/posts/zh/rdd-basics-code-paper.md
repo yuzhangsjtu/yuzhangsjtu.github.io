@@ -1,7 +1,7 @@
 ---
 title: "CIT5-断点回归设计基本原理、代码实现与文章解读"
 date: 2023-07-22T22:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["断点回归", "因果推断", "RDD"]
 summary: "RDD的基本原理及一篇空间断点论文精读，讲述地区行政级别提升的经济价值。"
 ---

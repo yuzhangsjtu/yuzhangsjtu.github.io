@@ -1,7 +1,7 @@
 ---
 title: "AER - The Slave Trade and the Origins of Mistrust in Africa"
 date: 2024-03-19T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "The historical slave trade gave rise to mistrust among groups within Africa that persists to this day."
 ---

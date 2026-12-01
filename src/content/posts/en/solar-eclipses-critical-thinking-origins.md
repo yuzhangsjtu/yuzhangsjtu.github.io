@@ -1,7 +1,7 @@
 ---
 title: "EJ - Solar Eclipses and the Origins of Critical Thinking and Complexity"
 date: 2024-01-22T14:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Problem"]
 summary: "Solar eclipses play an important role in stimulating curiosity, promoting the development of cognitive abilities, and accumulating human capital, thereby exerting an influence on technological development and economic growth."
 ---

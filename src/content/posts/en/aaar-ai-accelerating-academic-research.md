@@ -1,7 +1,7 @@
 ---
 title: "AAAR: Methodology and Experience of Using AI to Accelerate Academic Research"
 date: 2025-02-20T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "AI", "AAAR"]
 summary: "A social science PhD student's experience of using AI."
 ---

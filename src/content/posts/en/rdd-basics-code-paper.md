@@ -1,7 +1,7 @@
 ---
 title: "CIT5 — Regression Discontinuity Design: Fundamentals, Code Implementation, and Paper Interpretation"
 date: 2023-07-22T22:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Regression Discontinuity", "Causal Inference", "RDD"]
 summary: "The fundamentals of RDD and a close reading of a spatial RD paper that explores the economic value of upgrading a region's administrative status."
 ---

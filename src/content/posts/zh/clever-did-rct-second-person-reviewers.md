@@ -1,7 +1,7 @@
 ---
 title: "NC-巧妙的DID+RCT：回复审稿人时使用第二人称更有可能得到“善意”"
 date: 2024-02-07T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "DID"]
 summary: "巧妙的DID设计+1。"
 ---

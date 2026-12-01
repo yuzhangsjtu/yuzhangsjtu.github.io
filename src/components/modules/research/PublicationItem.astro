@@ -1,0 +1,82 @@
+---
+// One paper: title, authors (self bolded), venue + year, links, and a
+// collapsible abstract. Shared by /research and project pages.
+import type { Locale } from '~/i18n/config'
+import { localizePath, useTranslations } from '~/i18n'
+import type { Publication } from '~/data/publications'
+import { selfNames } from '~/data/publications'
+
+interface Props {
+  locale: Locale
+  pub: Publication
+}
+
+const { locale, pub } = Astro.props
+const t = useTranslations(locale, 'research')
+
+const linkLabels: Record<keyof NonNullable<Publication['links']>, string> = {
+  pdf: 'PDF',
+  preprint: 'Preprint',
+  doi: 'DOI',
+  code: 'Code',
+  data: 'Data',
+  slides: 'Slides',
+  post: t('link_post'),
+}
+const linkKeys = (Object.keys(linkLabels) as (keyof typeof linkLabels)[]).filter(
+  (key) => pub.links?.[key],
+)
+const isSelf = (name: string) => selfNames.includes(name)
+---
+
+<li class="py-4">
+  <div class="text-copy-14 font-medium leading-relaxed text-neutral-9">
+    {pub.title}
+  </div>
+  <div class="mt-1 text-copy-13 leading-relaxed text-neutral-7">
+    {
+      pub.authors.map((name, i) => (
+        <>
+          {i > 0 && ', '}
+          {isSelf(name) ? <b class="font-medium text-neutral-9">{name}</b> : name}
+        </>
+      ))
+    }
+    {'. '}
+    {pub.venue && <em>{pub.venue}</em>}
+    {pub.venueDetail && <>, {pub.venueDetail}</>}
+    {pub.venue && ', '}
+    {pub.year}.
+    {pub.note && <span class="ml-1 text-neutral-6">({pub.note})</span>}
+  </div>
+  {
+    linkKeys.length > 0 && (
+      <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-label-12">
+        {linkKeys.map((key) => {
+          const href = pub.links![key]!
+          const external = /^https?:/.test(href)
+          return (
+            <a
+              class="text-neutral-6 transition-colors hover:text-accent"
+              href={external ? href : localizePath(locale, href)}
+              rel={external ? 'noopener noreferrer' : undefined}
+              target={external ? '_blank' : undefined}
+            >
+              [{linkLabels[key]}]
+            </a>
+          )
+        })}
+      </div>
+    )
+  }
+  {
+    pub.abstract && (
+      <details class="mt-2 text-copy-13 text-neutral-7">
+        <summary class="cursor-pointer text-label-12 text-neutral-6 hover:text-accent">
+          {t('abstract')}
+        </summary>
+        <p class="mt-2 leading-relaxed">{pub.abstract}</p>
+      </details>
+    )
+  }
+</li>

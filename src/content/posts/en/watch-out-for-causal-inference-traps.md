@@ -1,7 +1,7 @@
 ---
 title: "Watch Out for Possible Traps in Causal Inference"
 date: 2020-04-23T23:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Notes", "Causal Inference", "Quasi-experimental Methods", "Property Tax"]
 summary: "Quasi-experimental methods have strict assumptions and testing procedures; rigorous research design is needed to avoid potential traps."
 ---

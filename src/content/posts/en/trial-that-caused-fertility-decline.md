@@ -1,7 +1,7 @@
 ---
 title: "RES — A Fertility Decline Triggered by a Single Case"
 date: 2024-04-25T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Gender and Fertility"]
 summary: "The Bradlaugh–Besant trial drove a fertility decline that spread exclusively along the British cultural sphere."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "PNAS - Historical Language Records Reveal a Surge of Cognitive Distortions in Recent Decades"
 date: 2021-07-27T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Cognitive Distortions", "Polarization"]
 summary: "Recent socioeconomic changes, new technologies, and social media may be linked to a surge in cognitive distortions."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Design and Writing of a Graduation Thesis in Urban Management: A Supervisor's Perspective"
 date: 2020-10-09T21:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Graduation Thesis"]
 summary: "Rongrong's thesis is nearly finished, while mine hasn't even started..."
 ---

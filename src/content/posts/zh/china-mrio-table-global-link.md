@@ -1,7 +1,7 @@
 ---
 title: "中国多区域投入产出表的编制及其与全球表的链接"
 date: 2020-10-30T20:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["MRIO", "投入产出分析"]
 summary: "听不懂的说，不过IELab可以关注一波。"
 ---

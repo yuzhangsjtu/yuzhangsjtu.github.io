@@ -1,7 +1,7 @@
 ---
 title: "RES-Economic Integration and the Transmission of Democracy"
 date: 2024-08-20T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Trade between democracies promotes the spread of democracy, but trade with non-democratic countries has a negligible effect on democracy."
 ---

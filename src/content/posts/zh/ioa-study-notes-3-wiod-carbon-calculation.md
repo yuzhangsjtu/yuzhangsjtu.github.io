@@ -1,7 +1,7 @@
 ---
 title: "投入产出分析学习笔记（三） 一个关于WIOD碳排的计算"
 date: 2020-08-14T17:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["投入产出分析", "MRIO", "Input-Output"]
 summary: "github上老师分享的命令，学习一下。真的举步维艰，很难找到指导者。这一点距离，天壤。"
 ---

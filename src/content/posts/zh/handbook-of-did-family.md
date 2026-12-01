@@ -1,7 +1,7 @@
 ---
 title: "Handbook of DID family"
 date: 2023-10-25T21:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["DID", "因果推断"]
 summary: "与DID有关的文章，侧重于实践。"
 ---

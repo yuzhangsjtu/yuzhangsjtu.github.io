@@ -1,7 +1,7 @@
 ---
 title: "Handbook of DID family"
 date: 2023-10-25T21:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["DID", "Causal Inference"]
 summary: "Articles related to DID, with a focus on practice."
 ---

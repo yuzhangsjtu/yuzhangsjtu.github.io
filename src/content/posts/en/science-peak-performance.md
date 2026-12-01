@@ -1,7 +1,7 @@
 ---
 title: Science — Early Stars and Late Masters Are Two Different Groups
 date: 2025-12-21T19:00:00+08:00
-category: { name: Research Notes, slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: [HIBL]
 summary: So what is the early signal of world-class achievement?
 ---

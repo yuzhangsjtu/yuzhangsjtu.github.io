@@ -1,7 +1,7 @@
 ---
 title: "AJPS — The Logic and Consequences of Professing Loyalty to the Autocrat"
 date: 2024-09-11T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Vulnerable officials are more likely to flatter the autocrat."
 ---

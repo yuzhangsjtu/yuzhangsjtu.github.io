@@ -1,7 +1,7 @@
 ---
 title: "REStat — Government Fragmentation and Economic Growth"
 date: 2024-10-02T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "In countries with low administrative capacity, small governments hinder economic growth."
 ---

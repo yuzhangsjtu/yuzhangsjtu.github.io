@@ -1,7 +1,7 @@
 ---
 title: "NC - A Clever DID+RCT: Using the Second Person When Replying to Reviewers Makes You More Likely to Receive 'Goodwill'"
 date: 2024-02-07T10:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "DID"]
 summary: "Clever DID design +1."
 ---

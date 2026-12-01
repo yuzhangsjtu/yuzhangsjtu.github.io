@@ -1,7 +1,7 @@
 ---
 title: "QJE - The Geographic Origins of Chinese Unification and European Polycentrism"
 date: 2024-11-18T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "Terrain matters a great deal; having a highly connected plain is crucial."
 ---

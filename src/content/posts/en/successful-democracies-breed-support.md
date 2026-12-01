@@ -1,7 +1,7 @@
 ---
 title: "RES - Successful Democracies Breed Their Own Support"
 date: 2024-05-22T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "Democracy generates a virtuous cycle for itself: good institutional performance leads citizens to develop greater support for democratic institutions."
 ---

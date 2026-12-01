@@ -1,7 +1,7 @@
 ---
 title: "JPE-解构制度：产权保护制度和契约制度"
 date: 2024-07-03T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu", "起源问题"]
 summary: "打开制度的黑箱，探究产权保护制度和契约制度对经济的影响。"
 ---

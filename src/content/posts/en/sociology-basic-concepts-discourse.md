@@ -1,7 +1,7 @@
 ---
 title: "Basic Sociological Concepts: Discourse"
 date: 2021-09-23T23:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Power", "Discourse", "Foucault"]
 summary: "A particular way of speaking and thinking based on certain shared assumptions, which (can) influence and shape people's understanding of and actions toward a given topic."
 ---

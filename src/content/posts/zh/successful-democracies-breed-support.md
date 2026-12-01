@@ -1,7 +1,7 @@
 ---
 title: "RES-成功的民主制度孕育了内部支持"
 date: 2024-05-22T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "民主制度给自身带来了正向循环，良好的制度表现促使公民对民主制度产生了更多的支持。"
 ---

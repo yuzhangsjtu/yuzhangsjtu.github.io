@@ -1,7 +1,7 @@
 ---
 title: Anthropic-AI辅助编程对技能培养有负面影响
 date: 2026-02-01T22:00:00+08:00
-category: { name: 研究笔记, slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: [HIBL]
 summary: Vibe一时爽，长期……很危险。
 ---

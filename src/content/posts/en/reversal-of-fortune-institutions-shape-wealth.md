@@ -1,7 +1,7 @@
 ---
 title: "QJE - Institutions, not geography, shaped the global wealth pattern of the past 500 years"
 date: 2024-06-04T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "European colonizers established institutions that protected private property and encouraged investment in originally backward regions, enabling those regions to surpass the originally richer ones in subsequent development and achieve a 'reversal of fortune'."
 ---

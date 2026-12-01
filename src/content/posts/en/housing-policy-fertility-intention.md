@@ -1,7 +1,7 @@
 ---
 title: "How Housing Policy Can Boost Fertility Intentions"
 date: 2021-07-24T23:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Housing", "Fertility"]
 summary: "Exploring how housing policy can boost fertility intentions requires first clarifying the role and function of housing for women of childbearing age and for families across the four stages of bearing, raising, educating, and establishing the next generation."
 ---

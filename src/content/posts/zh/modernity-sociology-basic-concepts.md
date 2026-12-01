@@ -1,7 +1,7 @@
 ---
 title: "社会学基本概念：现代性(Modernity)"
 date: 2021-09-28T17:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["全球化", "民族国家"]
 summary: "指向的是从18世纪中期欧洲启蒙运动到20世纪80年代中期这段时间，特征是世俗化、理性化、民主化、个体化以及科学的兴起。"
 ---

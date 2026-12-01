@@ -1,7 +1,7 @@
 ---
 title: "AER - Pricing the Risk of Hong Kong's Political Regime Shift Using the Real Estate Market"
 date: 2024-04-09T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Using Hong Kong's unique land lease system as a natural experiment to examine the impact of anticipated political regime change on the real estate market."
 ---

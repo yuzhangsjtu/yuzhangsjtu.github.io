@@ -1,7 +1,7 @@
 ---
 title: "QJE — Women and the Plough: Plough Agriculture and the Origins of Women's Gender Roles"
 date: 2024-02-20T20:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins"]
 summary: "Regions that historically used the plough have lower female labor force participation and weaker endorsement of gender equality."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Input-Output Analysis Study Notes (3) — A Carbon Emission Calculation with WIOD"
 date: 2020-08-14T17:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Input-Output Analysis", "MRIO", "Input-Output"]
 summary: "Studying the commands the teacher shared on GitHub. It really is an uphill struggle, and a guide is hard to find. This small gap feels like a world apart."
 ---

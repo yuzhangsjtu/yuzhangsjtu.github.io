@@ -1,7 +1,7 @@
 ---
 title: "CIT5 — Determinants of Human Behavior: A Joint Reading of Papers on Official Behavior and Cooperative Behavior"
 date: 2023-10-14T22:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Human Behavior", "Causal Inference", "DID", "Cohort DID", "RCT", "Experimental Economics"]
 summary: "Two papers on the factors influencing human behavior: one on the origins of cooperative behavior, and one on the impact of officials' early famine experiences on their later fiscal expenditure bias."
 ---

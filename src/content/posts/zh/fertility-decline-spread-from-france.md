@@ -1,7 +1,7 @@
 ---
 title: "EJ-近代欧洲生育转型从浪漫的法国扩散开来"
 date: 2024-05-09T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "性别与生育"]
 summary: "在工业革命到来之前，法国生育转型已经开始，这是与经济发展推动生育转型的观点不同的故事。"
 ---

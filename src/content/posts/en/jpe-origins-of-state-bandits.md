@@ -1,7 +1,7 @@
 ---
 title: "JPE — Stationary Bandits and the Origins of the State"
 date: 2024-09-24T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins Question"]
 summary: "\"Stationary bandits\" bring about functions resembling those of a state."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Nature - Higher Levels of Development Can Reverse Fertility Decline (Or Can They?)"
 date: 2024-03-26T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Gender, Marriage and Fertility"]
 summary: "As the Human Development Index (HDI) increases, fertility shows a long-term downward trend, but when HDI reaches a very high level and continues to rise, the trend of fertility decline reverses."
 ---

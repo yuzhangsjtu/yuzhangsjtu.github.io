@@ -1,7 +1,7 @@
 ---
 title: "EJ - Score Well on the Gaokao, Less Drive to Start a Business"
 date: 2024-10-31T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "People with high Gaokao scores are more inclined to enter the state system than to start a business."
 ---

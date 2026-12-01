@@ -1,3 +1,14 @@
 {
-  "page_title": "Projects"
+  "page_title": "Projects",
+  "eyebrow": "Project",
+  "back": "All projects",
+  "since": "Since {date}",
+  "status_active": "Active",
+  "status_paused": "Paused",
+  "status_archived": "Archived",
+  "post_count": "{count} posts",
+  "project_count": "{count} projects",
+  "related_posts": "Related posts",
+  "papers": "Papers",
+  "paper_count": "{count} papers"
 }

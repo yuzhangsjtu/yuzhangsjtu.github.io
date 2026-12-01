@@ -1,10 +1,9 @@
 ---
 title: "AAAR-AI加速学术研究常用提示词"
 date: 2024-06-05T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["AAAR", "AI", "Prompt"]
 summary: "常用的AI加速学术研究的提示词。"
-pin: true
 ---
 
 ### 常用提示词

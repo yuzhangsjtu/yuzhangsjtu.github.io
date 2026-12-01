@@ -1,7 +1,7 @@
 ---
 title: "REStat-中国的住房限购政策提高了（假）离婚率"
 date: 2024-09-01T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "限购政策解释了全国离婚率整体上升的19.9%，其中至少45%可以归因于假离婚。"
 ---

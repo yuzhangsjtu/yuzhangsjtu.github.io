@@ -1,7 +1,7 @@
 ---
 title: "Sociology Basic Concepts: Modernity"
 date: 2021-09-28T17:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Globalization", "Nation-State"]
 summary: "It refers to the period from the mid-18th-century European Enlightenment to the mid-1980s, characterized by secularization, rationalization, democratization, individualization, and the rise of science."
 ---

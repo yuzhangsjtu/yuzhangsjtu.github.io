@@ -1,7 +1,7 @@
 ---
 title: "Basic Mathematics for Econometrics"
 date: 2023-11-22T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["因果推断", "政策评估", "计量经济学"]
 summary: "不是科斯这样的理论大师，补一下数学还是非常重要的！"
 ---

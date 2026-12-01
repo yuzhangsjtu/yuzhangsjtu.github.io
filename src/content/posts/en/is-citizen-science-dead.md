@@ -1,7 +1,7 @@
 ---
 title: "Is Citizen Science Dead?"
 date: 2021-07-16T23:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Citizen Science"]
 summary: "Our world is polarized by social, economic, political, and environmental events."
 ---

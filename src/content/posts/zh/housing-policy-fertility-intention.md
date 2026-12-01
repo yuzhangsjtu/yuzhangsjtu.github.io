@@ -1,7 +1,7 @@
 ---
 title: "住房政策如何提促生育意愿"
 date: 2021-07-24T23:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["住房", "生育"]
 summary: "探究住房政策如何提升生育意愿，应首先明确住房在适龄女性及家庭在子代  生、养、育、成  四个阶段的角色和作用。"
 ---

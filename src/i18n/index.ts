@@ -5,17 +5,17 @@ import enDatetime from './messages/en/datetime.json'
 import enError from './messages/en/error.json'
 import enFriends from './messages/en/friends.json'
 import enHome from './messages/en/home.json'
-import enNote from './messages/en/note.json'
 import enProjects from './messages/en/projects.json'
 import enPost from './messages/en/post.json'
+import enResearch from './messages/en/research.json'
 import zhCommon from './messages/zh/common.json'
 import zhDatetime from './messages/zh/datetime.json'
 import zhError from './messages/zh/error.json'
 import zhFriends from './messages/zh/friends.json'
 import zhHome from './messages/zh/home.json'
-import zhNote from './messages/zh/note.json'
 import zhProjects from './messages/zh/projects.json'
 import zhPost from './messages/zh/post.json'
+import zhResearch from './messages/zh/research.json'
 
 import type { Locale } from './config'
 import { defaultLocale, locales } from './config'
@@ -30,9 +30,9 @@ const catalogs = {
     error: zhError,
     friends: zhFriends,
     home: zhHome,
-    note: zhNote,
     post: zhPost,
     projects: zhProjects,
+    research: zhResearch,
   },
   en: {
     common: enCommon,
@@ -40,9 +40,9 @@ const catalogs = {
     error: enError,
     friends: enFriends,
     home: enHome,
-    note: enNote,
     post: enPost,
     projects: enProjects,
+    research: enResearch,
   },
 } as const
 

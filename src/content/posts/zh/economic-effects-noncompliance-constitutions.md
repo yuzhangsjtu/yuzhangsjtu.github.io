@@ -1,7 +1,7 @@
 ---
 title: "JCE-(不)遵守宪法的经济影响"
 date: 2025-01-02T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "不遵守宪法会产生负面的经济后果。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "QJE-妇女与犁：犁耕农业与妇女性别角色的起源"
 date: 2024-02-20T20:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "历史上使用犁的地区，女性劳动参与率更低，人们对性别平等的观念认同更低。"
 ---

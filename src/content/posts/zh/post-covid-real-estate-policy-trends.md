@@ -1,7 +1,7 @@
 ---
 title: "疫情后房地产市场政策与走势"
 date: 2020-05-25T22:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["笔记", "房地产", "疫情"]
 summary: "邓院长的讲座，依旧详实精彩！"
 ---

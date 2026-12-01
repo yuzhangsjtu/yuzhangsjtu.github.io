@@ -1,7 +1,7 @@
 ---
 title: "投入产出分析学习笔记（一） 北师大讲座"
 date: 2020-07-23T20:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["投入产出分析", "MRIO", "Input-Output"]
 summary: "要开始学习新的技能，想和奎爷一起做SDGs的协同与拮抗，中国农业转型的碳排问题。"
 ---

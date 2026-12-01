@@ -1,7 +1,7 @@
 ---
 title: "Introducing Two AI Literature Review Platforms"
 date: 2024-12-16T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "AI"]
 summary: "Struggling with literature review? AI is here to help!"
 ---

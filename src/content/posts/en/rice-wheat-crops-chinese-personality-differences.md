@@ -1,7 +1,7 @@
 ---
 title: "Science - Rice in the South, Wheat in the North: Crop Cultivation and the Origin of Personality Differences Between Northern and Southern Chinese Populations"
 date: 2024-02-27T12:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origin Problem"]
 summary: "The labor forms of rice and wheat shaped the origins of collectivism and individualism."
 ---

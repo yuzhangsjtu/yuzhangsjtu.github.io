@@ -1,0 +1,130 @@
+---
+// Posts grouped by year → month in the timeline's relaxed layout. Used by
+// /posts (with the category filter hooking into data-* attributes) and by
+// project pages for their related posts.
+import type { Locale } from '~/i18n/config'
+import { localizePath, useTranslations } from '~/i18n'
+import type { PostEntry } from '~/lib/content'
+import { postPath } from '~/lib/content'
+
+interface Props {
+  locale: Locale
+  /** Already sorted newest first. */
+  posts: PostEntry[]
+}
+
+const { locale, posts } = Astro.props
+const t = useTranslations(locale, 'common')
+
+const grouped = new Map<number, Map<number, PostEntry[]>>()
+for (const post of posts) {
+  const year = post.data.date.getFullYear()
+  const month = post.data.date.getMonth() + 1
+  if (!grouped.has(year)) grouped.set(year, new Map())
+  const yearBucket = grouped.get(year)!
+  if (!yearBucket.has(month)) yearBucket.set(month, [])
+  yearBucket.get(month)!.push(post)
+}
+const years = [...grouped.keys()].sort((a, b) => b - a)
+
+const dateLocale = locale === 'zh' ? 'zh-CN' : 'en'
+const formatMonthLabel = (year: number, month: number) =>
+  new Intl.DateTimeFormat(dateLocale, { month: 'long' }).format(
+    new Date(year, month - 1, 1),
+  )
+---
+
+<div class="text-neutral-10/90">
+  {
+    years.map((year) => {
+      const yearBucket = grouped.get(year)!
+      const months = [...yearBucket.keys()].sort((a, b) => b - a)
+      const yearCount = months.reduce(
+        (sum, m) => sum + yearBucket.get(m)!.length,
+        0,
+      )
+      return (
+        <section class="mb-8" data-tl-year>
+          <div class="yohaku-tl-year-row mb-3">
+            <span class="yohaku-tl-year">{year}</span>
+            <span class="yohaku-tl-year-count" data-year-count>
+              {t('posts_total_count', { count: yearCount })}
+            </span>
+          </div>
+          {months.map((month) => (
+            <div data-tl-month>
+              <div class="yohaku-tl-month">
+                {formatMonthLabel(year, month)}
+              </div>
+              {yearBucket.get(month)!.map((post) => (
+                <a
+                  class="yohaku-tl-item"
+                  data-category={post.data.category.slug}
+                  href={localizePath(locale, postPath(post))}
+                >
+                  <span class="yohaku-tl-date">
+                    {post.data.date.getDate().toString().padStart(2, '0')}
+                  </span>
+                  <span class="yohaku-tl-title">{post.data.title}</span>
+                  <span class="yohaku-tl-meta">
+                    {post.data.category.name}
+                  </span>
+                </a>
+              ))}
+            </div>
+          ))}
+        </section>
+      )
+    })
+  }
+</div>
+
+<script>
+  // useTimelineReveal.ts port — IntersectionObserver adds data-tl-in with a
+  // batched stagger index (--tl-i), driving the yohaku-tl-fade-up entrance.
+  {
+    const STAGGER_CAP = 12
+    const BATCH_WINDOW_MS = 80
+    let batchCounter = 0
+    let batchTimer: ReturnType<typeof setTimeout> | null = null
+
+    const reveal = (target: HTMLElement) => {
+      if (target.dataset.tlIn !== undefined) return
+      const i = Math.min(batchCounter++, STAGGER_CAP)
+      target.style.setProperty('--tl-i', String(i))
+      target.dataset.tlIn = ''
+      if (batchTimer) clearTimeout(batchTimer)
+      batchTimer = setTimeout(() => {
+        batchCounter = 0
+        batchTimer = null
+      }, BATCH_WINDOW_MS)
+    }
+
+    const els = document.querySelectorAll<HTMLElement>(
+      '.yohaku-tl-year-row, .yohaku-tl-item, .yohaku-tl-month',
+    )
+    if (typeof IntersectionObserver === 'undefined') {
+      for (const el of els) el.dataset.tlIn = ''
+    } else {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue
+            reveal(entry.target as HTMLElement)
+            io.unobserve(entry.target)
+          }
+        },
+        { rootMargin: '0px 0px -2% 0px', threshold: 0 },
+      )
+      for (const el of els) {
+        const rect = el.getBoundingClientRect()
+        if (rect.bottom < 0) {
+          el.dataset.tlIn = ''
+          el.style.setProperty('--tl-i', '0')
+          continue
+        }
+        io.observe(el)
+      }
+    }
+  }
+</script>

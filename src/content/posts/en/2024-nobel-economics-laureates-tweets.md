@@ -1,7 +1,7 @@
 ---
 title: "Collection of Tweets on the 2024 Nobel Laureates in Economic Sciences"
 date: 2024-10-14T20:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu", "Origins Question"]
 summary: "Institutions are the fundamental cause of long-run economic growth."
 ---

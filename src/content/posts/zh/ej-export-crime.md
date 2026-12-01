@@ -1,7 +1,7 @@
 ---
 title: EJ-中国出口放缓后犯罪率增加
 date: 2025-04-16T18:00:00+08:00
-category: { name: 研究笔记, slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: [HIBL]
 summary: 城市人均出口每减少1000美元，当年每百万人口新增约143起刑事案件。
 ---

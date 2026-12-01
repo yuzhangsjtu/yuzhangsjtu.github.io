@@ -1,7 +1,7 @@
 ---
 title: "公民科学消亡了吗"
 date: 2021-07-16T23:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["公民科学"]
 summary: "我们的世界因社会、经济、政治和环境事件而两极分化。"
 ---

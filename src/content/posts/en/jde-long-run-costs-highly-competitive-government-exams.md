@@ -1,7 +1,7 @@
 ---
 title: "JDE — What Happened to Those Who Failed the Civil Service Exam?"
 date: 2024-06-19T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "DID"]
 summary: "Preparing for the civil service exam may ultimately be a futile investment: those who did not pass later had lower income potential, started families later, and were more likely to be unemployed."
 ---

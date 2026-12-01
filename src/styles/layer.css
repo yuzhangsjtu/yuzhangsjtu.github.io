@@ -209,6 +209,13 @@
     }
   }
 
+  /* posts category filter hides items/months/years via [hidden] */
+  .yohaku-tl-item[hidden],
+  [data-tl-month][hidden],
+  [data-tl-year][hidden] {
+    display: none;
+  }
+
   /* dense variant */
   .yohaku-tl-item--dense {
     padding: 3px 0;

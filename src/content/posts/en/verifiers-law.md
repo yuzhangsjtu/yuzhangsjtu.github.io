@@ -1,7 +1,7 @@
 ---
 title: Task Verifiability Shapes Whether AI Will Replace Us
 date: 2026-02-28T22:00:00+08:00
-category: { name: Research Notes, slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: [HIBL]
 summary: Two roads diverged in a wood.
 ---

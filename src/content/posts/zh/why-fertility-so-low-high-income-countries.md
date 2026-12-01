@@ -1,7 +1,7 @@
 ---
 title: "NBER WP-为什么高收入国家的生育率如此之低？"
 date: 2025-07-08T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "生育的黄金年龄，也是做很多其他事情的黄金年龄。"
 ---

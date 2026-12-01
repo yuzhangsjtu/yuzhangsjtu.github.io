@@ -1,7 +1,7 @@
 ---
 title: "Science-南稻北麦：作物种植与中国南北方人群性格差异的起源"
 date: 2024-02-27T12:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "水稻与小麦的劳作形式塑造了集体主义与个人主义的起源。"
 ---

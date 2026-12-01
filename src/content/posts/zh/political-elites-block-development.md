@@ -1,7 +1,7 @@
 ---
 title: "APSR-政治精英为何会阻碍技术与制度的发展"
 date: 2024-08-14T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "当政治精英担心变革会使自己失去权力时，他们就会阻碍经济和制度的发展。"
 ---

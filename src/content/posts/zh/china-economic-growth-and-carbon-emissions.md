@@ -1,7 +1,7 @@
 ---
 title: "中国经济发展与碳排放"
 date: 2020-11-22T17:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["MRIO", "碳排放"]
 summary: "米老师一系列研究真的很棒，问题集中，兼得尺度和精度。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Nature-更高水平的发展可以扭转生育率下降的趋势（吗）"
 date: 2024-03-26T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "性别与婚育"]
 summary: "随着人类发展指数（HDI）的增加，生育率呈现长期下降趋势，但当HDI到达很高的水平并继续上升时，生育率下降的趋势发生了逆转。"
 ---

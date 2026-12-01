@@ -1,7 +1,7 @@
 ---
 title: "Science - Cyber Captain Dragonfly? AI's Role in Democratic Deliberation"
 date: 2024-10-18T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "AI"]
 summary: "AI can help people reach consensus on complex social and political issues."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "From Causal Inference to Top 5 — An Introduction to Causal Inference Resources"
 date: 2023-05-26T21:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Causal Inference"]
 summary: "I want to promote learning in the form of a network, and make progress together with everyone!"
 ---

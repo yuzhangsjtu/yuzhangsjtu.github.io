@@ -1,37 +1,48 @@
 ---
-// Ports app/[locale]/posts/page.tsx — heading, pinned featured card, list,
-// pagination. Sort bar / aside actions (backend) removed.
-import type { Page } from 'astro'
+// Posts archive — the former /posts (paginated list) and /timeline merged
+// into one page: pinned featured cards on top, category filter, then every
+// post grouped by year → month in the timeline's relaxed layout.
 import type { Locale } from '~/i18n/config'
 import { useTranslations } from '~/i18n'
 import type { PostEntry } from '~/lib/content'
+import { getPosts } from '~/lib/content'
 import BaseLayout from '~/layouts/BaseLayout.astro'
 import NormalContainer from '~/components/layout/NormalContainer.astro'
 import PostFeaturedCard from '~/components/modules/post/PostFeaturedCard.astro'
-import PostListItem from '~/components/modules/post/PostListItem.astro'
-import ListPaginationNav from '~/components/ui/ListPaginationNav.astro'
+import PostTimeline from '~/components/modules/post/PostTimeline.astro'
 
 interface Props {
   locale: Locale
-  page: Page<PostEntry>
 }
 
-const { locale, page } = Astro.props
+const { locale } = Astro.props
 const t = useTranslations(locale, 'common')
 
-const isFirstPage = page.currentPage === 1
-let featuredPost: PostEntry | null = null
-let listItems = page.data
+const posts = await getPosts(locale)
+// Pinned posts: numeric pins in ascending order, then `pin: true` by date.
+const pinRank = (p: PostEntry) =>
+  typeof p.data.pin === 'number' ? p.data.pin : Number.POSITIVE_INFINITY
+const featuredPosts = posts
+  .filter((p) => p.data.pin !== false)
+  .sort((a, b) => pinRank(a) - pinRank(b))
 
-if (isFirstPage) {
-  const pinnedIndex = page.data.findIndex((item) => item.data.pin)
-  if (pinnedIndex !== -1) {
-    featuredPost = page.data[pinnedIndex]!
-    listItems = page.data.filter((_, i) => i !== pinnedIndex)
-  }
+// Categories in order of size, so the busiest filter comes first.
+const categoryCounts = new Map<string, { name: string; count: number }>()
+for (const post of posts) {
+  const { slug, name } = post.data.category
+  const current = categoryCounts.get(slug)
+  if (current) current.count += 1
+  else categoryCounts.set(slug, { name, count: 1 })
 }
+const categories = [...categoryCounts.entries()]
+  .map(([slug, v]) => ({ slug, ...v }))
+  .sort((a, b) => b.count - a.count)
 
-const totalPages = Math.max(page.lastPage, 1)
+const filterChipClass = [
+  'rounded-full border px-3 py-1 text-label-12 transition-colors',
+  'border-black/[0.06] text-neutral-7 hover:text-neutral-9 dark:border-white/[0.08]',
+  'data-[active]:border-accent/40 data-[active]:bg-accent/8 data-[active]:text-accent',
+]
 ---
 
 <BaseLayout locale={locale} title={t('page_title_posts')}>
@@ -39,34 +50,86 @@ const totalPages = Math.max(page.lastPage, 1)
     <div class="text-label-12 uppercase tracking-[4px] text-neutral-5">
       Blog
     </div>
-    <h1 class="mt-2.5 text-title-28 font-normal text-neutral-9">
-      {t('posts_heading')}
-    </h1>
+    <div class="mt-2.5 flex items-baseline justify-between gap-4">
+      <h1 class="text-title-28 font-normal text-neutral-9">
+        {t('posts_heading')}
+      </h1>
+      <span class="text-label-12 tabular-nums text-neutral-6" data-posts-total>
+        {t('posts_total_count', { count: posts.length })}
+      </span>
+    </div>
 
-    {featuredPost && <PostFeaturedCard locale={locale} post={featuredPost} />}
+    {
+      featuredPosts.map((post) => (
+        <PostFeaturedCard locale={locale} post={post} />
+      ))
+    }
 
-    <div
-      aria-hidden
-      class="mt-5 h-[1.25rem] border-b border-black/[0.06] pb-3 dark:border-white/[0.06]"
+    <nav
+      aria-label={t('posts_filter_label')}
+      class="mt-8 flex flex-wrap gap-2 border-b border-black/[0.06] pb-5 dark:border-white/[0.06]"
+      id="posts-filter"
     >
-    </div>
+      <button class:list={filterChipClass} data-active data-filter="" type="button">
+        {t('posts_filter_all')}
+        <span class="ml-1 tabular-nums opacity-60">{posts.length}</span>
+      </button>
+      {
+        categories.map((c) => (
+          <button class:list={filterChipClass} data-filter={c.slug} type="button">
+            {c.name}
+            <span class="ml-1 tabular-nums opacity-60">{c.count}</span>
+          </button>
+        ))
+      }
+    </nav>
 
-    <div>
-      {listItems.map((item) => <PostListItem locale={locale} post={item} />)}
-    </div>
-
-    <ListPaginationNav
-      ariaLabel="Pagination"
-      hasNext={!!page.url.next}
-      hasPrev={!!page.url.prev}
-      nextHref={page.url.next}
-      nextLabel={t('pagination_next')}
-      prevHref={page.url.prev}
-      prevLabel={t('pagination_prev')}
-      info={t('pagination_page_info', {
-        current: page.currentPage,
-        total: totalPages,
-      })}
-    />
+    <main class="mt-8">
+      <PostTimeline locale={locale} posts={posts} />
+    </main>
   </NormalContainer>
 </BaseLayout>
+
+<script define:vars={{ totalTemplate: t('posts_total_count') }}>
+  // Category filter — client-side, mirrored in ?category= so it's linkable.
+  const chips = document.querySelectorAll('#posts-filter [data-filter]')
+  const items = document.querySelectorAll('.yohaku-tl-item[data-category]')
+  const totalEl = document.querySelector('[data-posts-total]')
+  const format = (n) => totalTemplate.replace('{count}', String(n))
+
+  const apply = (slug) => {
+    for (const chip of chips) {
+      chip.toggleAttribute('data-active', chip.dataset.filter === slug)
+    }
+    let total = 0
+    for (const item of items) {
+      const show = !slug || item.dataset.category === slug
+      item.hidden = !show
+      if (show) total += 1
+    }
+    for (const month of document.querySelectorAll('[data-tl-month]')) {
+      month.hidden = !month.querySelector('.yohaku-tl-item:not([hidden])')
+    }
+    for (const year of document.querySelectorAll('[data-tl-year]')) {
+      const count = year.querySelectorAll('.yohaku-tl-item:not([hidden])').length
+      year.hidden = count === 0
+      const countEl = year.querySelector('[data-year-count]')
+      if (countEl) countEl.textContent = format(count)
+    }
+    if (totalEl) totalEl.textContent = format(total)
+  }
+
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      const slug = chip.dataset.filter || ''
+      const url = new URL(location.href)
+      if (slug) url.searchParams.set('category', slug)
+      else url.searchParams.delete('category')
+      history.replaceState(null, '', url)
+      apply(slug)
+    })
+  }
+
+  const initial = new URL(location.href).searchParams.get('category') || ''
+  if (initial) apply(initial)
+</script>

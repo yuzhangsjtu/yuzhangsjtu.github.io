@@ -1,7 +1,7 @@
 ---
 title: "CIT5-历史生育率转变-RES和EJ论文共读"
 date: 2023-09-23T22:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["生育率", "因果推断", "DID"]
 summary: "两篇相呼应的论文，讲述了现代欧洲低生育率转变的扩散，表明在经济之外，文化因素对现代性的影响也很重要。"
 ---

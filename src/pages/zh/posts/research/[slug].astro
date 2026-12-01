@@ -1,0 +1,15 @@
+---
+// 研究笔记 (slug: research) was renamed to 读书笔记 (slug: reading).
+// Keeps old /posts/research/<slug> links alive as static redirects.
+import type { GetStaticPaths } from 'astro'
+import { getPosts, slugOf } from '~/lib/content'
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts('zh')
+  return posts
+    .filter((post) => post.data.category.slug === 'reading')
+    .map((post) => ({ params: { slug: slugOf(post.id) } }))
+}) satisfies GetStaticPaths
+
+return Astro.redirect(`/zh/posts/reading/${Astro.params.slug}`, 301)
+---

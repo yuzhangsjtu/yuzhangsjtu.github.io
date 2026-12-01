@@ -1,7 +1,7 @@
 ---
 title: "后疫情时代的全球气候变化减排"
 date: 2020-11-04T11:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["疫情", "COVID-19", "碳排放"]
 summary: "清华的地学，和南大的地学，明显不在一个维度上。"
 ---

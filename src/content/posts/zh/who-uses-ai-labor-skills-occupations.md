@@ -1,7 +1,7 @@
 ---
 title: "Anthropic-谁在使用AI？劳动力技能与职业分布"
 date: 2025-04-01T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "总而言之，敲键盘的使用AI较多。"
 ---

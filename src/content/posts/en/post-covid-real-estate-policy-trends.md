@@ -1,7 +1,7 @@
 ---
 title: "Post-COVID Real Estate Market Policies and Trends"
 date: 2020-05-25T22:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Notes", "Real Estate", "COVID-19"]
 summary: "Dean Deng's lecture, as detailed and brilliant as ever!"
 ---

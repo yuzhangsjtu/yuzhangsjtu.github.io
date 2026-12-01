@@ -1,7 +1,7 @@
 ---
 title: "CIT5-人类行为之决定 官员行为与合作行为论文共读"
 date: 2023-10-14T22:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["人类行为", "因果推断", "DID", "队列DID", "RCT", "实验经济学"]
 summary: "两篇讲述人类行为的影响因素的论文，分别是合作行为的起源与官员早期饥荒经历对后期财政支出偏向的影响。"
 ---

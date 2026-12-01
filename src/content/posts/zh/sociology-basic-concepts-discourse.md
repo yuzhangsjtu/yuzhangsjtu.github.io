@@ -1,7 +1,7 @@
 ---
 title: "社会学基本概念：话语(Discourse)"
 date: 2021-09-23T23:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["权力", "话语", "福柯"]
 summary: "一种基于某些共享假设的特定言说和思考方式，（可以）影响和形塑人们对某个话题的理解和行动。"
 ---

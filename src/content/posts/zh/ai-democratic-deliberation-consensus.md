@@ -1,7 +1,7 @@
 ---
 title: "Science-赛博蜻蜓队长？AI在民主议事中的作用"
 date: 2024-10-18T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "AI"]
 summary: "AI可以在复杂的社会和政治议题上帮助人们达成共识。"
 ---

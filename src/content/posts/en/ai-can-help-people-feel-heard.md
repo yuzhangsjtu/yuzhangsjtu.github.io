@@ -1,7 +1,7 @@
 ---
 title: "PNAS — AI Is a Good Confidant, Provided People Don't Know It's AI"
 date: 2024-04-16T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "AI can help people feel heard, but an AI label diminishes this impact."
 ---

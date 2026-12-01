@@ -1,7 +1,7 @@
 ---
 title: "EXIOBASE结构介绍"
 date: 2023-11-16T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["MRIO", "MATLAB", "投入产出分析"]
 summary: "细细拆解一下EXIOBASE，了解其构造，这是使用的基础。"
 ---

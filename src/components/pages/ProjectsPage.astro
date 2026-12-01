@@ -1,11 +1,12 @@
 ---
-// Ports app/[locale]/projects/{page,layout}.tsx — mono list with the
-// scramble-in name animation (text-scramble.ts ported to vanilla JS).
-// Data comes from src/data/projects.ts instead of apiClient.project.getAll().
+// /projects — index of projects (src/content/projects). Each row links to
+// the project's own page; keeps the mono list + scramble-in name animation
+// from the Yohaku port.
 import type { Locale } from '~/i18n/config'
-import { useTranslations } from '~/i18n'
-import { projects } from '~/data/projects'
+import { localizePath, useTranslations } from '~/i18n'
+import { getPosts, getProjects, projectPath, slugOf } from '~/lib/content'
 import { siteConfig } from '~/site.config'
+import { publications } from '~/data/publications'
 import BaseLayout from '~/layouts/BaseLayout.astro'
 import WiderContainer from '~/components/layout/WiderContainer.astro'
 
@@ -18,18 +19,16 @@ const t = useTranslations(locale, 'projects')
 const tCommon = useTranslations(locale, 'common')
 
 const githubUsername = siteConfig.user.socialIds.github
+const projects = await getProjects(locale)
+const posts = await getPosts(locale)
+const postCount = (tag?: string) =>
+  tag ? posts.filter((p) => p.data.tags.includes(tag)).length : 0
 
-function formatDate(dateStr?: string): string {
-  if (!dateStr) return ''
-  const d = new Date(dateStr)
-  return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}`
-}
+const paperCount = (slug: string) =>
+  publications.filter((p) => p.project === slug).length
 
-const mid = Math.ceil(projects.length / 2)
-const columns = {
-  left: projects.slice(0, mid),
-  right: projects.slice(mid),
-}
+const formatDate = (d: Date) =>
+  `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}`
 
 const rowDelay = 80
 ---
@@ -58,94 +57,63 @@ const rowDelay = 80
         }
       </header>
 
-      <main>
-        <!-- Desktop: 2 columns -->
-        <div class="hidden gap-14 lg:grid lg:grid-cols-2">
-          {
-            [columns.left, columns.right].map((items, col) => (
-              <div>
-                {items.map((project, i) => {
-                  const Tag = project.projectUrl ? 'a' : 'div'
-                  return (
-                    <Tag
-                      class:list={[
-                        'group -mx-3 block rounded-md px-3 py-3 transition-colors hover:bg-accent/6',
-                        i !== items.length - 1 && 'mb-4 border-b border-neutral-2',
-                        project.projectUrl && 'cursor-pointer',
-                      ]}
-                      href={project.projectUrl}
-                      rel={project.projectUrl ? 'noopener noreferrer' : undefined}
-                      target={project.projectUrl ? '_blank' : undefined}
-                    >
-                      <div class="flex items-center gap-2">
-                        <span
-                          class="text-copy-14 font-medium text-neutral-9"
-                          data-scramble
-                          data-delay={(col === 0 ? 0 : columns.left.length * rowDelay) + i * rowDelay}
-                        >
-                          <span class="invisible">{project.name}</span>
-                        </span>
-                        <span class="ml-auto shrink-0 text-label-12 text-neutral-6">
-                          {formatDate(project.createdAt)}
-                        </span>
-                      </div>
-                      {project.description && (
-                        <p class="mt-1.5 text-copy-13 leading-relaxed text-neutral-7 transition-colors group-hover:text-neutral-8">
-                          {project.description}
-                        </p>
-                      )}
-                    </Tag>
-                  )
-                })}
-              </div>
-            ))
-          }
-        </div>
-
-        <!-- Mobile: 1 column -->
-        <div class="lg:hidden">
-          {
-            projects.map((project, i) => {
-              const Tag = project.projectUrl ? 'a' : 'div'
-              return (
-                <Tag
-                  class:list={[
-                    'group -mx-3 block rounded-md px-3 py-3 transition-colors hover:bg-accent/6',
-                    i !== projects.length - 1 && 'mb-4 border-b border-neutral-2',
-                    project.projectUrl && 'cursor-pointer',
-                  ]}
-                  href={project.projectUrl}
-                  rel={project.projectUrl ? 'noopener noreferrer' : undefined}
-                  target={project.projectUrl ? '_blank' : undefined}
-                >
-                  <div class="flex items-center gap-2">
-                    <span
-                      class="text-copy-14 font-medium text-neutral-9"
-                      data-scramble
-                      data-delay={i * rowDelay}
-                    >
-                      <span class="invisible">{project.name}</span>
+      <main class="grid gap-x-14 lg:grid-cols-2">
+        {
+          projects.map((project, i) => {
+            const count = postCount(project.data.tag)
+            const papers = paperCount(slugOf(project.id))
+            const counts = [
+              papers > 0 && t('paper_count', { count: papers }),
+              count > 0 && t('post_count', { count }),
+            ].filter(Boolean)
+            const external = project.data.url
+            return (
+              <a
+                class="group -mx-3 block cursor-pointer rounded-md border-b border-neutral-2 px-3 py-4 transition-colors hover:bg-accent/6"
+                href={external ?? localizePath(locale, projectPath(project))}
+                rel={external ? 'noopener noreferrer' : undefined}
+                target={external ? '_blank' : undefined}
+              >
+                <div class="flex items-center gap-2">
+                  <span
+                    class="text-copy-14 font-medium text-neutral-9"
+                    data-scramble
+                    data-delay={i * rowDelay}
+                  >
+                    <span class="invisible">{project.data.name}</span>
+                  </span>
+                  {external && (
+                    <span class="text-label-12 text-neutral-6 transition-colors group-hover:text-accent">
+                      ↗
                     </span>
-                    <span class="ml-auto shrink-0 text-label-12 text-neutral-6">
-                      {formatDate(project.createdAt)}
-                    </span>
-                  </div>
-                  {project.description && (
-                    <p class="mt-1.5 text-copy-13 leading-relaxed text-neutral-7 transition-colors group-hover:text-neutral-8">
-                      {project.description}
-                    </p>
                   )}
-                </Tag>
-              )
-            })
-          }
-        </div>
+                  {project.data.status !== 'active' && (
+                    <span class="rounded-sm border border-neutral-3 px-1.5 text-caption-10 uppercase tracking-wider text-neutral-6">
+                      {t(`status_${project.data.status}`)}
+                    </span>
+                  )}
+                  <span class="ml-auto shrink-0 text-label-12 text-neutral-6">
+                    {formatDate(project.data.date)}
+                  </span>
+                </div>
+                <p class="mt-1.5 text-copy-13 leading-relaxed text-neutral-7 transition-colors group-hover:text-neutral-8">
+                  {project.data.description}
+                </p>
+                {counts.length > 0 && (
+                  <div class="mt-2 text-label-12 text-neutral-6 transition-colors group-hover:text-accent">
+                    {counts.join(' · ')} →
+                  </div>
+                )}
+              </a>
+            )
+          })
+        }
       </main>
 
       <footer
-        class="mt-7 border-t border-neutral-2 pt-3 text-right text-label-12 text-neutral-6"
+        class="mt-7 pt-3 text-right text-label-12 text-neutral-6"
       >
-        {projects.length} projects
+        {t('project_count', { count: projects.length })}
       </footer>
     </div>
   </WiderContainer>

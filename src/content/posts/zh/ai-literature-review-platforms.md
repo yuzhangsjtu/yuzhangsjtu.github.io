@@ -1,7 +1,7 @@
 ---
 title: "介绍两个AI文献综述平台"
 date: 2024-12-16T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "AI"]
 summary: "文献综述有困难，AI来帮您！"
 ---

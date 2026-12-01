@@ -1,7 +1,7 @@
 ---
 title: "REStat-卷王室友的负面效果？竞争如何影响同侪效应"
 date: 2024-06-26T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "利用大学随机分配室友的案例，研究发现当两个高水平的学生成为室友时，竞争就会产生负面作用。"
 ---

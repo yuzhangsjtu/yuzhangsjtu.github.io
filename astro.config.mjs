@@ -9,7 +9,19 @@ import remarkMath from 'remark-math'
 // https://astro.build/config
 export default defineConfig({
   site: 'https://yuzhangsjtu.github.io',
-  integrations: [sitemap()],
+  integrations: [
+    // Skip the /posts/research/* redirect stubs.
+    sitemap({ filter: (page) => !page.includes('/posts/research/') }),
+  ],
+  // Timeline was merged into /posts; notes were removed.
+  redirects: {
+    '/timeline': '/posts',
+    '/zh/timeline': '/zh/posts',
+    '/notes': '/posts',
+    '/zh/notes': '/zh/posts',
+    // /posts/research/* → /posts/reading/* is handled by
+    // src/pages/(zh/)posts/research/[slug].astro (dynamic, so not here).
+  },
   // v7 defaults to 'jsx' whitespace rules, which drop the space between
   // adjacent inline elements — keep HTML-rule compression.
   compressHTML: true,

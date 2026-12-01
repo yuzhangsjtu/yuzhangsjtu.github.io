@@ -1,7 +1,7 @@
 ---
 title: "PNAS-历史语言记录揭示了近几十年来认知扭曲的激增"
 date: 2021-07-27T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["认知扭曲", "极化"]
 summary: "最近的社会经济变化、新技术和社交媒体可能与认知扭曲的激增有关。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "REStat-政府分裂与经济增长"
 date: 2024-10-02T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "在行政能力低下的国家，小政府会拖累经济增长。"
 ---

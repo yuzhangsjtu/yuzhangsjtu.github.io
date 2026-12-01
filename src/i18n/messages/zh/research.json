@@ -1,0 +1,11 @@
+{
+  "heading": "研究",
+  "empty": "论文列表正在整理中。在此之前，完整的发表记录可以在这里查看：",
+  "full_list": "完整发表记录见",
+  "status_published": "已发表",
+  "status_working": "工作论文",
+  "status_in_progress": "进行中",
+  "abstract": "摘要",
+  "link_post": "博客解读",
+  "status_preprint": "预印本"
+}

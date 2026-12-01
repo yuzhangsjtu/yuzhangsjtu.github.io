@@ -1,7 +1,7 @@
 ---
 title: "JPE-家庭联产承包责任制引致了约100万女孩“消失”"
 date: 2024-03-12T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "性别与婚育"]
 summary: "家庭联产承包责任制诱发了约100万女孩“消失”，效果集中在一胎为女孩的多孩家庭中。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "APSR — Why Political Elites Block Technological and Institutional Development"
 date: 2024-08-14T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "When political elites fear that change will cost them their power, they block economic and institutional development."
 ---

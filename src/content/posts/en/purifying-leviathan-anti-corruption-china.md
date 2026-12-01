@@ -1,7 +1,7 @@
 ---
 title: "JoP-Purifying the Leviathan: From Performance to Loyalty in China's Anti-Corruption Campaign"
 date: 2024-12-17T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Conceptualizes and empirically tests the governance shift in China over the past 30 years from tolerating corruption to punishing corruption."
 ---

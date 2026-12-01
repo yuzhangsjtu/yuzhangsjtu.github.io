@@ -1,7 +1,7 @@
 ---
 title: "PNAS-人工智能是好的知音，前提是人们不知道那是AI"
 date: 2024-04-16T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "AI可以帮助人们感觉被倾听，但是AI标签会削弱这一影响。"
 ---

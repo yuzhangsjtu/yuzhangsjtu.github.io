@@ -1,7 +1,7 @@
 ---
 title: "J Law Econ-After the Anticorruption Campaign, Did Fewer People Take the Civil Service Exam?"
 date: 2025-03-19T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "The conclusion is that fewer did, but everyone knows what happened afterward."
 ---

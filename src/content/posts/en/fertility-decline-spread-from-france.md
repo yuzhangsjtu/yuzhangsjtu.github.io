@@ -1,7 +1,7 @@
 ---
 title: "EJ — The Modern European Fertility Transition Spread Outward from Romantic France"
 date: 2024-05-09T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Gender and Fertility"]
 summary: "Before the Industrial Revolution arrived, France's fertility transition had already begun—a story that differs from the view that economic development drives the fertility transition."
 ---

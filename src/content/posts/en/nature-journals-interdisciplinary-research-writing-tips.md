@@ -1,7 +1,7 @@
 ---
 title: "An Overview of Interdisciplinary Research in Nature and Its Sister Journals, Plus Writing and Publishing Tips for Top-Tier Journals"
 date: 2020-09-15T17:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Nature"]
 summary: "I will definitely get a Nature paper."
 ---

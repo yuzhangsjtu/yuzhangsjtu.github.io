@@ -1,7 +1,7 @@
 ---
 title: "JPE-土匪与国家的起源"
 date: 2024-09-24T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "“固定土匪”（stationary bandits）带来了类似于国家的职能。"
 ---

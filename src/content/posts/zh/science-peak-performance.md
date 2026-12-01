@@ -1,7 +1,7 @@
 ---
 title: Science-“少年得志”与“后期大师”是两批人
 date: 2025-12-21T19:00:00+08:00
-category: { name: 研究笔记, slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: [HIBL]
 summary: 那么什么是世界级成就的早期信号呢？
 ---

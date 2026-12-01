@@ -1,7 +1,7 @@
 ---
 title: "Science-与AI对话能持续减少阴谋论"
 date: 2024-09-16T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "设计得当的AI系统可以在改善公共讨论和应对错误信息方面发挥重要作用。"
 ---

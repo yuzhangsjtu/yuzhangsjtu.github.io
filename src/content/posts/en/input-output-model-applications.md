@@ -1,7 +1,7 @@
 ---
 title: "Input-Output Analysis Study Notes (2): The Input-Output Model and Its Applications in Economic Analysis and Simulation"
 date: 2020-08-02T20:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Input-Output Analysis", "MRIO", "Input-Output"]
 summary: "Both the speaker and the host are formidably brilliant!"
 ---

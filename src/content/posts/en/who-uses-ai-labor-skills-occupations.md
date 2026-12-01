@@ -1,7 +1,7 @@
 ---
 title: "Anthropic — Who Is Using AI? Labor Skills and Occupational Distribution"
 date: 2025-04-01T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "In short, the keyboard-pounders use AI the most."
 ---

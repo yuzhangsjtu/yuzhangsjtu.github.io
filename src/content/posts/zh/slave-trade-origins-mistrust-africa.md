@@ -1,7 +1,7 @@
 ---
 title: "AER-奴隶贸易和非洲不信任的起源"
 date: 2024-03-19T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "起源问题"]
 summary: "历史上的奴隶贸易引发了非洲内部群体的不信任并持续至今。"
 ---

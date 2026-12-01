@@ -1,7 +1,7 @@
 ---
 title: "REStat — China's Home-buying Restriction Policy Raised the (Fake) Divorce Rate"
 date: 2024-09-01T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "The home-buying restriction policy explains 19.9% of the overall rise in the national divorce rate, of which at least 45% can be attributed to fake divorces."
 ---

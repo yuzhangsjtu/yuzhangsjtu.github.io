@@ -1,7 +1,7 @@
 ---
 title: "JPE — Democracy Does Cause Growth"
 date: 2024-05-28T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "In the long run, democratization increases GDP per capita by about 20%."
 ---

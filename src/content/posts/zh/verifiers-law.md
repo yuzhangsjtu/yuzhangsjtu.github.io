@@ -1,7 +1,7 @@
 ---
 title: 任务可验证性影响我们会不会被AI替代
 date: 2026-02-28T22:00:00+08:00
-category: { name: 研究笔记, slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: [HIBL]
 summary: 一片树林里分出两条路。
 ---

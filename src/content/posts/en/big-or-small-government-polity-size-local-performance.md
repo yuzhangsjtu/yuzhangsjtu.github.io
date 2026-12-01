@@ -1,7 +1,7 @@
 ---
 title: "AER - Big or Small Government? Polity Size and Local Government Performance"
 date: 2024-08-26T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Smaller local governments deliver more efficient and equitable public services."
 ---

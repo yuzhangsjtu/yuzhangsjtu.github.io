@@ -1,7 +1,7 @@
 ---
 title: "RES-Live Trial Broadcasting Narrowed the Gender Gap in Judicial Adjudication"
 date: 2025-08-04T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Effective openness brings greater justice."
 ---

@@ -1,7 +1,7 @@
 ---
 title: "JPE-民主确实导致了增长"
 date: 2024-05-28T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu"]
 summary: "从长远来看，民主化会使人均GDP增加约20%。"
 ---

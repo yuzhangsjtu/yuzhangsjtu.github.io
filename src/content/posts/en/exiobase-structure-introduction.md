@@ -1,7 +1,7 @@
 ---
 title: "Introduction to the EXIOBASE Structure"
 date: 2023-11-16T10:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["MRIO", "MATLAB", "Input-Output Analysis"]
 summary: "A careful breakdown of EXIOBASE to understand its construction, which is the basis for using it."
 ---

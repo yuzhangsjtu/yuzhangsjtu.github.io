@@ -1,7 +1,7 @@
 ---
 title: EJ — Crime Rises After China's Export Slowdown
 date: 2025-04-16T18:00:00+08:00
-category: { name: Research Notes, slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: [HIBL]
 summary: For every $1,000 drop in a city's per-capita exports, roughly 143 additional criminal cases per million people that year.
 ---

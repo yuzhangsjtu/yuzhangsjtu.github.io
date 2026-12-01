@@ -1,7 +1,7 @@
 ---
 title: "JF-住房选择的游击战？邻居政治立场与家庭房屋销售决策"
 date: 2024-04-03T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Polarization"]
 summary: "如果我的新邻居与我的政治立场相左，那我有更大概率卖房走人。"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "社会学基本概念：全球化(Globalization)"
 date: 2021-09-25T11:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["全球化", "民族国家"]
 summary: "让原本在地理空间上散落分布的人口距离变近、交流增加，使整个地球成为一个命运共同体或者全球社会的各种过程。"
 ---

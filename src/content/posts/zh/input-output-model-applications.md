@@ -1,7 +1,7 @@
 ---
 title: "投入产出分析学习笔记（二） 投入产出模型及其在经济分析与模拟中的应用"
 date: 2020-08-02T20:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["投入产出分析", "MRIO", "Input-Output"]
 summary: "主讲人与主持人都强得可怕！"
 ---

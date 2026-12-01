@@ -1,7 +1,7 @@
 ---
 title: "土地非农化的治理效率 （二）治理效率的本质"
 date: 2020-11-06T22:30:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["土地非农化", "治理效率", "新制度经济学", "交易费用"]
 summary: "回归社会科学。"
 ---

@@ -1,3 +1,14 @@
 {
-  "page_title": "项目"
+  "page_title": "项目",
+  "eyebrow": "Project",
+  "back": "全部项目",
+  "since": "始于 {date}",
+  "status_active": "进行中",
+  "status_paused": "暂停",
+  "status_archived": "已完结",
+  "post_count": "{count} 篇文章",
+  "project_count": "{count} 个项目",
+  "related_posts": "相关文章",
+  "papers": "论文",
+  "paper_count": "{count} 篇论文"
 }

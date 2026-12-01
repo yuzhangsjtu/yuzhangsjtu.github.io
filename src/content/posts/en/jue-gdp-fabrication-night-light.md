@@ -1,7 +1,7 @@
 ---
 title: "JUE — Using Nighttime Light to Identify GDP Fabrication in Official Promotions"
 date: 2024-07-18T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL"]
 summary: "Leveraging the age discontinuity in official promotions, the study finds that mayors' promotion incentives produce about a 3-percentage-point fabrication in the GDP growth rate, an effect that is not observed in other non-manipulable indicators of economic growth such as nighttime light."
 ---

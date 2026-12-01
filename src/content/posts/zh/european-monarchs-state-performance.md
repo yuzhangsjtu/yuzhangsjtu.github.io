@@ -1,7 +1,7 @@
 ---
 title: "ECTA-欧洲君主对国家绩效的影响"
 date: 2025-02-24T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL"]
 summary: "利用近亲繁殖系数作为工具变量，确认君主能力对国家绩效的影响是因果性的。"
 ---

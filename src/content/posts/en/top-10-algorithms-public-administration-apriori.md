@@ -1,7 +1,7 @@
 ---
 title: "Top 10 Classic Algorithms and Their Applications in Public Administration: Apriori"
 date: 2022-02-20T23:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["Apriori"]
 summary: "A look at the top 10 classic algorithms and their applications in the field of public administration."
 ---

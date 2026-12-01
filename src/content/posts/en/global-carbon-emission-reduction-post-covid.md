@@ -1,7 +1,7 @@
 ---
 title: "Global Carbon Emission Reduction in the Post-COVID Era"
 date: 2020-11-04T11:30:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["pandemic", "COVID-19", "carbon emissions"]
 summary: "The earth sciences at Tsinghua University and Nanjing University are clearly not on the same level."
 ---

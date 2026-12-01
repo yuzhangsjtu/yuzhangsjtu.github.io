@@ -1,7 +1,7 @@
 ---
 title: "AER-殖民者死亡率差异塑造了殖民地的制度差异，并影响了当今的经济发展"
 date: 2024-06-11T18:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["HIBL", "Acemoglu", "起源问题"]
 summary: "利用殖民者死亡率这一创新性的工具变量，作者发现殖民者死亡率决定的早期殖民制度对现代经济表现有深远影响，揭示了制度在长期经济发展中的关键作用。"
 ---

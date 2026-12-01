@@ -1,7 +1,7 @@
 ---
 title: "JF — Guerrilla Warfare in Housing Choices? Neighbors' Political Stance and Household Home Sale Decisions"
 date: 2024-04-03T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Polarization"]
 summary: "If my new neighbor holds opposing political views, I'm more likely to sell my home and move away."
 ---

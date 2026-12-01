@@ -1,7 +1,7 @@
 ---
 title: "AER-The Agricultural Origins of Long-Term-Oriented Thinking (Myopia)"
 date: 2024-03-05T18:00:00+08:00
-category: { name: "Research Notes", slug: research }
+category: { name: "Reading Notes", slug: reading }
 tags: ["HIBL", "Origins"]
 summary: "Geographic differences in the natural returns to agricultural investment have had a persistent effect on the time preferences of different societies."
 ---

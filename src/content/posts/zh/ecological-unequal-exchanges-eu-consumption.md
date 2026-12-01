@@ -1,7 +1,7 @@
 ---
 title: "Ecologically unequal exchanges driven by EU consumption"
 date: 2023-11-17T10:00:00+08:00
-category: { name: "研究笔记", slug: research }
+category: { name: "读书笔记", slug: reading }
 tags: ["MRIO", "MATLAB", "投入产出分析"]
 summary: "解析一篇Nature Sustainability论文，关于欧盟消费驱动下的生态不平等，是MRIO的应用之一。"
 ---
