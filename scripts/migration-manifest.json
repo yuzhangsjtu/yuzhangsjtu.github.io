@@ -1078,5 +1078,33 @@
     "title_en": "Deep Research Will Make Literature-Sharing Public Accounts Obsolete",
     "category": "tech",
     "seconds": 1091
+  },
+  "20260810-md_paper.md": {
+    "status": "done",
+    "slug": "markdown-based-paper-revision-workflow",
+    "title": "基于Markdown的论文修改工作流",
+    "title_en": "Markdown-Based Paper Revision Workflow",
+    "category": "tech"
+  },
+  "20260921-Hermes_Agent.md": {
+    "status": "done",
+    "slug": "academic-twin-hermes-agent",
+    "title": "Scaling！基于Hermes Agent的学术分身构建",
+    "title_en": "Scaling! Building an Academic Twin with Hermes Agent",
+    "category": "tech"
+  },
+  "20261009-CASP_Intelligence_Explosion.md": {
+    "status": "done",
+    "slug": "ai-automating-ai-rd-intelligence-explosion",
+    "title": "当 AI 接管 AI 研发：智能爆炸及其应对措施",
+    "title_en": "When AI Takes Over AI R&D: The Intelligence Explosion and How to Respond",
+    "category": "reading"
+  },
+  "20261019-Defensive_Writing_in_GPT.md": {
+    "status": "done",
+    "slug": "gpt-defensive-writing",
+    "title": "GPT模型的“防御性写作”",
+    "title_en": "Defensive Writing in GPT Models",
+    "category": "reading"
   }
 }
