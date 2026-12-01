@@ -11,6 +11,7 @@ import { slugOf } from '~/lib/content'
 import BaseLayout from '~/layouts/BaseLayout.astro'
 import PageColorGradient from '~/components/common/PageColorGradient.astro'
 import Toc from '~/components/modules/toc/Toc.astro'
+import PostPager from '~/components/modules/post/PostPager.astro'
 
 interface Props {
   locale: Locale
@@ -39,7 +40,12 @@ const summary = data.summary ?? ''
         class="yohaku-paper-main-slot relative min-w-0 max-w-[952px] flex-1 mx-auto px-0 md:px-4"
       >
         <div class="relative w-full min-w-0">
-          <div>
+          <!-- Pagefind: only this subtree is indexed (title + body). -->
+          <div
+            data-pagefind-body
+            data-pagefind-filter={`category:${data.category.name}`}
+            data-pagefind-meta={`date:${data.date.toISOString().slice(0, 10)}`}
+          >
             <div class="mb-8">
               <!-- PostTitle (pageExtra.tsx) -->
               <h1
@@ -50,6 +56,7 @@ const summary = data.summary ?? ''
 
               <!-- PostMetaBarInternal → PostMetaBar -->
               <div
+                data-pagefind-ignore
                 class="mb-8 flex min-w-0 shrink grow flex-wrap items-center justify-center gap-2 text-label-12 text-neutral-6"
               >
                 <span>
@@ -93,12 +100,14 @@ const summary = data.summary ?? ''
             </div>
 
             <article class="prose">
-              <div class="sr-only">
+              <div class="sr-only" data-pagefind-ignore>
                 <h1>{data.title}</h1>
               </div>
               <Content />
             </article>
           </div>
+
+          <PostPager locale={locale} post={post} />
         </div>
       </div>
 

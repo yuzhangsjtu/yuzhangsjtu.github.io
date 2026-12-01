@@ -25,6 +25,8 @@ export default defineConfig({
   // v7 defaults to 'jsx' whitespace rules, which drop the space between
   // adjacent inline elements — keep HTML-rule compression.
   compressHTML: true,
+  // Opt-in only: links marked data-astro-prefetch (e.g. the post pager).
+  prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   markdown: {
     // v7's default Sätteri processor doesn't run remark/rehype plugins —
     // keep the unified pipeline for KaTeX math.

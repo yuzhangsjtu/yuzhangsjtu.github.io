@@ -1,0 +1,170 @@
+---
+// Site search (⌘K / Ctrl+K / "/"). Static-site replacement for the original
+// mx-space-backed search modal: the index is built by Pagefind after
+// `astro build` (see pagefind.yml) and loaded lazily on first open. Each
+// <html lang> has its own index, so a page only ever searches its locale.
+// Behavior lives in src/scripts/search.ts.
+import type { Locale } from '~/i18n/config'
+import { useTranslations } from '~/i18n'
+
+interface Props {
+  locale: Locale
+}
+
+const { locale } = Astro.props
+const t = useTranslations(locale, 'common')
+
+const messages = JSON.stringify({
+  all: t('posts_filter_all'),
+  empty: t('search_empty'),
+  idle: t('search_idle'),
+  loading: t('search_loading'),
+  unavailable: t('search_unavailable'),
+  count: t('search_result_count'),
+})
+---
+
+<dialog
+  id="search-dialog"
+  data-hide-print
+  aria-label={t('search_title')}
+  class="search-dialog m-0 size-full max-h-none max-w-none bg-transparent p-0 backdrop:bg-transparent"
+>
+  <div
+    data-search-scrim
+    class="flex size-full items-start justify-center px-4 pt-[12vh] max-sm:pt-4"
+  >
+    <div
+      class:list={[
+        'search-panel flex max-h-[min(640px,76vh)] w-full max-w-[640px] flex-col overflow-hidden rounded-xl',
+        'bg-[#fefefb] dark:bg-neutral-2',
+        'border border-black/5 dark:border-white/[0.06]',
+        'shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_40px_-12px_rgba(0,0,0,0.18)]',
+        'dark:shadow-[0_1px_2px_rgba(0,0,0,0.2),0_12px_40px_-12px_rgba(0,0,0,0.5)]',
+      ]}
+    >
+      <!-- Input row -->
+      <div class="flex items-center gap-3 px-4">
+        <i class="i-mingcute-search-line shrink-0 text-icon-md text-neutral-6"></i>
+        <input
+          id="search-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          enterkeyhint="go"
+          placeholder={t('search_placeholder')}
+          aria-label={t('search_title')}
+          aria-controls="search-results"
+          class="min-w-0 flex-1 bg-transparent py-4 text-copy-15 text-neutral-9 outline-none placeholder:text-neutral-6 [&::-webkit-search-cancel-button]:hidden"
+        />
+        <button
+          type="button"
+          data-search-close
+          aria-label={t('search_close')}
+          class="shrink-0 rounded-md px-1.5 py-0.5 text-label-12 text-neutral-6 ring-1 ring-border transition-colors hover:text-neutral-9"
+        >
+          esc
+        </button>
+      </div>
+
+      <!-- Category filter chips (filled from the index on first open) -->
+      <div
+        id="search-filters"
+        role="radiogroup"
+        aria-label={t('search_filter_label')}
+        class="hidden flex-wrap gap-1.5 px-4 pb-3"
+      >
+      </div>
+
+      <div class="h-px shrink-0 bg-neutral-9/[0.06] dark:bg-white/[0.06]"></div>
+
+      <!-- Results -->
+      <div class="min-h-0 flex-1 overflow-y-auto overscroll-contain">
+        <p
+          id="search-status"
+          aria-live="polite"
+          class="px-4 py-10 text-center text-copy-13 text-neutral-7"
+        >
+          {t('search_idle')}
+        </p>
+        <ul id="search-results" role="listbox" class="hidden p-2"></ul>
+      </div>
+
+      <!-- Keyboard hints -->
+      <div
+        class="hidden shrink-0 items-center gap-4 border-t border-black/[0.05] px-4 py-2.5 text-label-12 text-neutral-6 sm:flex dark:border-white/[0.05]"
+      >
+        <span class="flex items-center gap-1.5">
+          <kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd>
+          {t('search_hint_navigate')}
+        </span>
+        <span class="flex items-center gap-1.5">
+          <kbd class="search-kbd">↵</kbd>
+          {t('search_hint_open')}
+        </span>
+        <span class="flex items-center gap-1.5">
+          <kbd class="search-kbd">esc</kbd>
+          {t('search_hint_close')}
+        </span>
+        <span id="search-count" class="ml-auto"></span>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script id="search-messages" type="application/json" set:html={messages} />
+
+<style>
+  /* Thick blur level (cheatsheet: modal scrim) on a translucent paper wash.
+     No hand-written -webkit- twin: the CSS minifier merges the pair into the
+     prefixed one only, which Chrome ignores on ::backdrop. */
+  .search-dialog::backdrop {
+    background-color: rgb(250 247 240 / 0.55);
+    backdrop-filter: blur(40px);
+  }
+  :global([data-theme='dark']) .search-dialog::backdrop {
+    background-color: rgb(10 10 10 / 0.55);
+  }
+
+  .search-dialog[open] .search-panel {
+    animation: search-in 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .search-dialog[open]::backdrop {
+    animation: search-fade 220ms ease;
+  }
+  @keyframes search-in {
+    from {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.985);
+    }
+  }
+  @keyframes search-fade {
+    from {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .search-dialog[open] .search-panel,
+    .search-dialog[open]::backdrop {
+      animation: none;
+    }
+  }
+
+  .search-kbd {
+    display: inline-flex;
+    min-width: 1.25rem;
+    justify-content: center;
+    border-radius: 4px;
+    padding: 0 4px;
+    font-family: inherit;
+    box-shadow: inset 0 0 0 1px var(--color-border);
+  }
+
+  /* Pagefind wraps hits in <mark>: a soft accent wash, never a hard fill. */
+  #search-results :global(mark) {
+    background-color: color-mix(in oklch, var(--color-accent) 16%, transparent);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 1px;
+  }
+</style>

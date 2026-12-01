@@ -26,5 +26,9 @@
   "category_pinned_label": "Pinned",
   "category_sub_tags_label": "Tags in this category",
   "tag_cross_categories_label": "Appears in",
-  "category_empty": "Nothing here yet."
+  "category_empty": "Nothing here yet.",
+  "pager_label": "Post navigation",
+  "pager_prev": "Previous",
+  "pager_next": "Next",
+  "pager_back": "Back to {category}"
 }

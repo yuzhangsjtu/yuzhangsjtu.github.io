@@ -1,0 +1,7 @@
+# Pagefind runs after `astro build` (see package.json) and indexes dist/.
+# Only elements marked data-pagefind-body (post + project detail pages) are
+# indexed; each <html lang> gets its own index, so zh and en never mix.
+site: dist
+exclude_selectors:
+  # KaTeX renders every formula twice (MathML + HTML spans) — pure noise.
+  - ".katex"

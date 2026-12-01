@@ -26,5 +26,9 @@
   "category_pinned_label": "置顶",
   "category_sub_tags_label": "此分类下的标签",
   "tag_cross_categories_label": "散见于",
-  "category_empty": "尚无篇章。"
+  "category_empty": "尚无篇章。",
+  "pager_label": "文章导航",
+  "pager_prev": "上一篇",
+  "pager_next": "下一篇",
+  "pager_back": "返回「{category}」列表"
 }

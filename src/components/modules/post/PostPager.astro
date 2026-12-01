@@ -1,0 +1,92 @@
+---
+// Previous / next post within the same category, by date: "previous" is the
+// older post, "next" the newer one. Laid out newer-left / older-right (the
+// same reading order as the newest-first post list). Pins don't matter here.
+// Ends of the chain simply leave that side empty — no wrap-around.
+import type { Locale } from '~/i18n/config'
+import { localizePath, useTranslations } from '~/i18n'
+import type { PostEntry } from '~/lib/content'
+import { getPosts, postPath } from '~/lib/content'
+
+interface Props {
+  locale: Locale
+  post: PostEntry
+}
+
+const { locale, post } = Astro.props
+const t = useTranslations(locale, 'post')
+const { category } = post.data
+
+// getPosts is newest-first.
+const siblings = (await getPosts(locale)).filter(
+  (p) => p.data.category.slug === category.slug,
+)
+const index = siblings.findIndex((p) => p.id === post.id)
+const newer = index > 0 ? siblings[index - 1] : undefined
+const older = index >= 0 ? siblings[index + 1] : undefined
+
+const formatDate = (d: Date) => d.toISOString().slice(0, 10)
+
+// `side` is the visual column (arrow + alignment); `rel` keeps the semantic
+// prev/next relation regardless of where the card sits.
+const cards = [
+  { entry: newer, label: t('pager_next'), side: 'left' as const, rel: 'next' },
+  { entry: older, label: t('pager_prev'), side: 'right' as const, rel: 'prev' },
+]
+---
+
+<nav
+  aria-label={t('pager_label')}
+  data-hide-print
+  class="mt-16 border-t border-black/[0.06] pt-8 dark:border-white/[0.06]"
+>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+    {
+      cards.map(({ entry, label, side, rel }) =>
+        entry ? (
+          <a
+            href={localizePath(locale, postPath(entry))}
+            rel={rel}
+            data-astro-prefetch="hover"
+            class:list={[
+              'pager-card group flex min-w-0 flex-col gap-1.5 rounded-lg px-4 py-3.5',
+              'ring-1 ring-border transition-[background-color,box-shadow] duration-200',
+              'hover:bg-neutral-2 hover:ring-accent/30 dark:hover:bg-neutral-3',
+              side === 'right' && 'sm:col-start-2 sm:items-end sm:text-right',
+            ]}
+          >
+            <span class="flex items-center gap-1 text-label-12 text-neutral-6">
+              {side === 'left' && (
+                <i class="i-mingcute-left-line text-icon-sm transition-transform duration-200 group-hover:-translate-x-0.5" />
+              )}
+              {label}
+              {side === 'right' && (
+                <i class="i-mingcute-right-line text-icon-sm transition-transform duration-200 group-hover:translate-x-0.5" />
+              )}
+            </span>
+            <span class="line-clamp-2 break-normal text-copy-14 font-medium text-neutral-9 transition-colors duration-200 group-hover:text-accent">
+              {entry.data.title}
+            </span>
+            <time
+              datetime={entry.data.date.toISOString()}
+              class="text-label-12 text-neutral-6"
+            >
+              {formatDate(entry.data.date)}
+            </time>
+          </a>
+        ) : (
+          <div aria-hidden="true" class="hidden sm:block" />
+        ),
+      )
+    }
+  </div>
+
+  <div class="mt-6 text-center">
+    <a
+      href={`${localizePath(locale, '/posts')}?category=${encodeURIComponent(category.slug)}`}
+      class="yohaku-link--underline text-label-12 text-neutral-7 hover:text-accent"
+    >
+      {t('pager_back', { category: category.name })}
+    </a>
+  </div>
+</nav>

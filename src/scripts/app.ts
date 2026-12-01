@@ -1,6 +1,7 @@
 // Client-side behaviors ported from the original React providers/components:
 // header scroll opacity + float-in, mobile menu, relative time, MiSans loader.
 
+import { setupSearch } from './search'
 import { transitionViewIfSupported } from './view-transition'
 
 /* ------------------------------------------------------------------ *
@@ -120,6 +121,9 @@ const setupMobileMenu = () => {
   })
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && mobile.dataset.open === 'true') close()
+  })
+  document.addEventListener('search:open', () => {
+    if (mobile.dataset.open === 'true') close()
   })
 }
 
@@ -311,3 +315,4 @@ setupThemeSwitcher()
 setupLocaleSwitcher()
 setupRelativeTime()
 setupMiSans()
+setupSearch()
